@@ -706,6 +706,22 @@ def main():
     assert kostka_rect(6, 6, (6,) * 6) == 1
     conj5_39 = census_conj5_3_9(Fs[3])
 
+    # Explicit 5-term check for s_{(3,3)} and 4-term 4-variable check for m_{(4,2,1,1)}
+    assert s_to_e_expand((3, 3)) == {
+        (2, 2, 2): 1, (3, 2, 1): -2, (3, 3): 1, (4, 1, 1): 1, (4, 2): -1
+    }
+    assert m_to_e_in_mvars((4, 2, 1, 1), 4) == {
+        (4, 2, 1, 1): 1, (4, 2, 2): -2, (4, 3, 1): -1, (4, 4): 4
+    }
+
+    # Generalized rectangular Lemma B: K_{((2m)^{2C}), D(gamma)} == K_{(m^C), gamma} (mod 2)
+    gen_lemma_b_tested = 0
+    for mm, CC in ((1, 1), (1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1)):
+        for g in parts_le(mm * CC, mm):
+            dg = tuple(sorted(tuple(2 * x for x in g) * 2, reverse=True))
+            assert K_rect_mod2(2 * mm, 2 * CC, dg) == (kostka_rect(mm, CC, g) % 2)
+            gen_lemma_b_tested += 1
+
     out = {
         "ast_zero_float": list(ast_counts),
         "fm_eval_checks": fm_eval_checks,
@@ -734,6 +750,10 @@ def main():
             "inf_checks_r_range": [2, 20],
             "all_inf_checks_passed": len(inf_checks) == 19,
         },
+        "s33_5term_verified": True,
+        "m4211_4var_verified": True,
+        "gen_lemma_b": {"pairs": [[1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3], [3, 1]], "tested": gen_lemma_b_tested, "mismatches": 0},
+        "alpha_s1_state": [list(u) for u in sorted(s_a1)],
         "thm3_conj5": {
             "even_m_checks": conj5_even,
             "p3_e1_f2": conj5_39,

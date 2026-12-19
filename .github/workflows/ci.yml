@@ -22,7 +22,7 @@ jobs:
         run: python3 hp_check.py
       - name: Run pytest
         run: pytest -W error
-      - name: Verify TeX parity
+      - name: Verify TeX parity and exact Lean axiom snapshot
         run: python3 scripts/check_tex_parity.py
       - name: Verify LF SHA256SUMS
         run: sha256sum -c SHA256SUMS
@@ -35,9 +35,10 @@ jobs:
         run: |
           curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-      - name: Build, audit axioms, and run leanchecker
+      - name: Build, audit axioms (strict), verify snapshot, and run leanchecker
         working-directory: lean
         run: |
           lake build
-          lake env lean AuditAxioms.lean
+          lake env lean -DwarningAsError=true AuditAxioms.lean > /tmp/axioms_ci.txt
+          diff -u axioms_snapshot.txt /tmp/axioms_ci.txt
           lake env leanchecker --fresh TripathyDivisibility

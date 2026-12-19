@@ -22,7 +22,7 @@
 \newcommand{\supp}{\operatorname{supp}}
 \newcommand{\Sym}{\mathfrak{S}}
 
-\title[Resolution of Tripathy's Elementary-Basis Divisibility Conjectures]{Exact Resolution of Tripathy's Elementary-Basis Multinomial Divisibility Conjectures on Schur Pullbacks}
+\title[Classification of Tripathy's Corrected Conjecture 4 ($p=2$) and Disproof of Conjecture 5]{Complete $p = 2$ Classification of Tripathy's Corrected Elementary-Basis Divisibility Conjecture and Disproof of Conjecture~5}
 
 \author{Lluis Eriksson}
 \address{Independent Researcher}
@@ -31,488 +31,495 @@
 \begin{document}
 
 \begin{abstract}
-In 2016, Arnav Tripathy (\texttt{arXiv:1611.07982v1}) introduced the Schur inner product $g(m,n) = \langle s_{m^{n-m}} s_{(n-m)^m}, s_{m^m}^{2(k-1)} \rangle$ for $n = km$ and formulated three divisibility conjectures for $m = p^e$, $n = p^f$ ($p$ prime, $1 \le e < f$): Conjecture~2 predicts $\val_p g(p^e, p^f) = f - e$, while Conjectures~4 and~5 propose term-by-term $p^{f-e}$-divisibility after expanding $F_m = \sum_{\lambda \subset m^m} s_\lambda s'_{\tilde{\lambda}^*}$ in the elementary basis and taking the multinomial expansion of $F_m^{2(k-1)}$ (grouped by pairs $(\mu,\nu)$ in Conjecture~4, and ungrouped by triples $(\lambda,\mu,\nu)$ in Conjecture~5). Tripathy proved Conjectures~2 and~4 for $p=2, e=1$, and Conjecture~2 for $p=2, f=e+1$.
+In 2016, Arnav Tripathy (\texttt{arXiv:1611.07982v1}) introduced the Schur inner product $g(m,n) = \langle s_{m^{n-m}} s_{(n-m)^m}, s_{m^m}^{2(k-1)} \rangle$ for $n = km$ ($k \ge 2$, $L = 2(k-1)$) and formulated three divisibility conjectures for $m = p^e$, $n = p^f$ ($p$ prime, $1 \le e < f$): Conjecture~2 predicts the exact valuation $\val_p g(p^e, p^f) = f - e$, while Conjectures~4 and~5 predict term-by-term $p^{f-e}$-divisibility after expanding a Schur pullback $F_m$ in the elementary basis and raising it to the $L$-th power (grouped by pairs $(\mu,\nu)$ in Conjecture~4, and ungrouped by triples $(\lambda,\mu,\nu)$ in Conjecture~5). In the printed statement of Proposition~3 and Conjecture~4, the pullback sum runs over the rectangle $\lambda \subseteq (n-m)^m$; replacing that rectangle by the square $\lambda \subseteq m^m$ yields the mathematically intended expression $F_m = \sum_{\lambda \subseteq m^m} s_\lambda s'_{\tilde{\lambda}^*}$, whose exact relation $g(m,n) = \langle F_m^L, s_{(n-m)^m} s'_{(n-m)^m} \rangle$ we derive via the symmetric-function coproduct. (Under the literal rectangular interpretation with $C = n-m$, each summand has total degree $mC$ across both alphabets, so $F^L$ has total degree $LmC > 2mC$ for every $k > 2$ and every term pairs to zero trivially.)
 
-This paper completely resolves Conjecture~4 for $p=2$ and disproves Conjecture~5 in all even degrees and at the smallest odd-prime case, while leaving Conjecture~2 itself explicitly open outside Tripathy's proved cases:
+Working with the corrected square pullback $F_m$ and its $m$-variable elementary specialization $\overline{F}_m \in \Z[e_1,\dots,e_m, e'_1,\dots,e'_m]$, we completely classify all $p = 2$ instances of corrected Conjecture~4 and disprove corrected Conjecture~5:
 \begin{enumerate}[leftmargin=2em,itemsep=2pt]
-\item \textbf{Theorem~\ref{thm:c4-k2} (Conjecture~4, true case).} For every even integer $m \ge 2$ and $n = 2m$ ($k = 2$, $L = 2$), every grouped term in the elementary-basis multinomial expansion of $F_m^2$ paired with $s_{(m^m)} s'_{(m^m)}$ is divisible by~$2$. In particular, Conjecture~4 holds for all $(p,e,f) = (2,e,e+1)$ with $e \ge 1$.
-\item \textbf{Theorem~\ref{thm:c4-false} (Conjecture~4, infinite counterexample family, unbounded deficit).} For every integer $f \ge 4$, setting $(p,e,f) = (2,2,f)$ ($m=4$, $n=2^f$, $k=2^{f-2}$, $L=2^{f-1}-2$), the grouped $(L-1,1)$ term with $(\mu_1,\nu_1) = ((3,3,2),(4,3,1))$ of multiplicity $L-1$ and its swap $(\nu_1,\mu_1)$ of multiplicity~$1$ has exact $2$-adic valuation $1 < f - 2 = f - e$, giving valuation deficit $f - 3 \to \infty$. At $f = 4$ ($m=4, n=16$), this term equals $4{,}669{,}976{,}718 \equiv 2 \pmod{4}$.
-\item \textbf{Theorem~\ref{thm:c5-false} (Conjecture~5, disproof).} For every even $m = 2a \ge 2$ and every $k \ge 2$ (hence all $(p,e,f) = (2,e,f)$ with $1 \le e < f$), the single-triple term $c_{(m^a),(m^a),(m^a)} = 2(k-1)$ equals~$1 \not\equiv 0 \pmod{2^{f-e}}$ (and even without the exponent typo in Tripathy's printed statement, equals $(-1)^a \not\equiv 0 \pmod{2^{f-e}}$). At the smallest odd-prime case $(p,e,f) = (3,1,2)$ ($m=3, n=9, L=4$), the two-triple term with $c_{(3),(3),(3,3)} = 3$ and $c_{(3,3,3),(3,3,3),\emptyset} = 1$ equals~$4 \equiv 1 \pmod{3}$.
+\item \textbf{Theorem~\ref{thm:c4-k2} (Corrected Conjecture~4, true case).} For every even integer $m \ge 2$ and $n = 2m$ ($k = 2$, $L = 2$), every grouped term in the elementary-basis multinomial expansion of $\overline{F}_m^2$ paired with $s_{(m^m)} s'_{(m^m)}$ is even. Combined with Tripathy's Theorem~11 ($p=2, e=1$), corrected Conjecture~4 holds whenever $e = 1$ or $f = e + 1$.
+\item \textbf{Theorem~\ref{thm:c4-false} (Corrected Conjecture~4, complete $p = 2$ disproof).} For all integers $e \ge 2$ and $f \ge e + 2$, setting $m = 2^e$, $n = 2^f$, $k = 2^{f-e}$, and $L = 2^{f-e+1} - 2$, applying the iterated doubling map $D^{e-2}$ (where $D(\gamma) = (2\gamma) \cup (2\gamma)$) to the base $(m,n) = (4, 2^{f-e+2})$ pair $(\mu_1,\nu_1) = ((3,3,2),(4,3,1))$ (multiplicity $L-1$) and its swap $(\nu_1,\mu_1)$ (multiplicity~$1$) produces a grouped $(L-1,1)$ term with exact $2$-adic valuation~$1 < f - e$, giving valuation deficit $f - e - 1 \ge 1$. At the minimal case $(e,f) = (2,4)$ ($m=4, n=16$), this term equals $4{,}669{,}976{,}718 \equiv 2 \pmod{4}$. Thus, for $p = 2$, corrected Conjecture~4 holds if and only if $e = 1$ or $f = e + 1$.
+\item \textbf{Theorem~\ref{thm:c5-false} (Corrected Conjecture~5, disproof).} For every even $m = 2a \ge 2$ and every $k \ge 2$ ($n = km$, $L = 2(k-1)$), the single-triple family with multiplicity $c_{(m^a),(m^a),(m^a)} = L$ yields an exponentiated multinomial summand equal to $((-1)^a)^L = 1$ (and a positive-support unexponentiated summand equal to $(-1)^a$). Specializing to $(p,e,f) = (2,e,f)$ with $1 \le e < f$, $2^{f-e} \ge 2$ divides neither~$1$ nor $(-1)^a$. At $(p,e,f) = (3,1,2)$ ($m=3, n=9, L=4$), the two-triple family $c_{(3),(3),(3,3)} = 3$, $c_{(3,3,3),(3,3,3),\emptyset} = 1$ yields summand $4 \equiv 1 \pmod{3}$ under both conventions.
 \end{enumerate}
 
-The proofs of Theorems~\ref{thm:c4-k2}, \ref{thm:c4-false}, and~\ref{thm:c5-false} combine elementary symmetric-function algebra over $\Z$ and $\F_2$ with finite $\F_2$-automaton fixed-point computations certified without floating point. Specifically, we separate what is proved purely by hand, what finite identities and bounded censuses are checked by exact integer Python scripts (including $AST=(0,0,0)$ zero-float verification and $50$-digit consistency checks), and what $27$ declarations are formally kernel-checked in pure-\texttt{Init} Lean~4.36.0 under standard axioms contained in $\{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$.
+Conjecture~2 itself is neither proved nor disproved here: Krashen's sharpness result (cited in~\cite{Tripathy2016}) supplies the lower bound $2^{f-e} \mid g(2^e, 2^f)$ for all $p = 2$, Tripathy proved exact equality for $(2,e,e+1)$ and $(2,1,f)$, and the general exact-valuation statement remains open outside those proved cases. We separate purely analytical proofs from finite exact-integer checks in \texttt{verify\_zero\_float.py} (AST-audited for three floating-point constructs), a supplementary $50$-decimal-digit \texttt{mpmath} consistency script (\texttt{hp\_check.py}), and $27$ theorem declarations formally checked in pure-\texttt{Init} Lean~4.36.0 with axioms contained in $\{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$.
 \end{abstract}
 
 \maketitle
 
-\section{Introduction and Exact Formulation}
+\section{Introduction, Source Discrepancy, and Exact Formulation}
 
-Let $\Lambda$ be the ring of symmetric functions over $\Z$, with Schur basis $\{s_\lambda\}$, elementary basis $\{e_\lambda\}$, and monomial basis $\{m_\lambda\}$, equipped with the standard Hall inner product $\langle s_\lambda, s_\mu \rangle = \delta_{\lambda,\mu}$. We write $\tilde{\lambda}$ for the transpose (conjugate) partition of $\lambda$, and for a partition $\lambda$ fitting inside the $m \times r$ rectangle $r^m$ (meaning at most $m$ rows and at most $r$ columns, i.e., $\ell(\lambda) \le m$ and $\lambda_1 \le r$), we denote by $\lambda^*$ its complement inside $r^m$, defined by $\lambda^*_i = r - \lambda_{m+1-i}$ for $1 \le i \le m$. (In Remark~9 of~\cite{Tripathy2016}, the complement formula carries the minor typographical shift $n+1-\lambda_{m+1-i}$ instead of $n-\lambda_{m+1-i}$.) The transpose dual $\tau(\lambda) = \tilde{\lambda}^*$ is therefore taken inside the transposed rectangle $m^r$; when $r = m$, $\tau$ is an involution on the set $\mathcal{P}(m,m)$ of partitions fitting inside the square $m \times m$.
+Let $\Lambda$ be the ring of symmetric functions over $\Z$, with Schur basis $\{s_\lambda\}$, elementary basis $\{e_\lambda\}$, and monomial basis $\{m_\lambda\}$, equipped with the standard Hall inner product $\langle s_\lambda, s_\mu \rangle = \delta_{\lambda,\mu}$. We write $\tilde{\lambda}$ for the transpose (conjugate) partition of $\lambda$, and $\omega : \Lambda \to \Lambda$ for the standard involution $\omega(s_\lambda) = s_{\tilde{\lambda}}$, $\omega(e_r) = h_r$. When working with partitions fitting inside an $m \times r$ rectangle (at most $m$ rows and at most $r$ columns, padded with trailing zeros to length~$m$), we denote the rotated complement by $\lambda^*_i = r - \lambda_{m+1-i}$ for $1 \le i \le m$, and write $\tau(\lambda) = \tilde{\lambda}^*$ for the transpose dual fitting inside the transposed $r \times m$ rectangle. (In Remark~9 of the \texttt{arXiv:1611.07982v1} source file \texttt{SchubertTrans.tex}~\cite{Tripathy2016}, the complement formula carries the shift $n+1-\lambda_{m+1-i}$ instead of $n-\lambda_{m+1-i}$.)
 
-Following Tripathy~\cite{Tripathy2016}, for positive integers $m$ and $n = km$ with $k \ge 2$, set $L = 2(k-1)$ and define
+To avoid any collision with Tripathy's rectangle notation (where $m^n$ denotes $n$ rows and $m$ columns), we write
 \[
-g(m, n) = \langle s_{m^{n-m}} s_{(n-m)^m},\, s_{m^m}^{2(k-1)} \rangle.
+(r^c) = (\underbrace{r, \dots, r}_{c})
 \]
-Using the Grassmannian Schubert pullback identity (Theorem~8 of~\cite{Tripathy2016}) on $G(m,2m) \times G(m,2m) \to G(m^2, 4m^2)$ and the Cauchy identity, define in $\Lambda \otimes_{\Z} \Lambda$ (with unprimed and primed variable sets $x$ and $y$):
+throughout our proofs for the partition with $c$ parts each equal to~$r$, with the convention $(r^0) = \emptyset$. Thus Tripathy's rectangle $(n-m)^m$ (having $m$ rows and $n-m$ columns) corresponds to the partition $((n-m)^m)$, and its transpose (having $n-m$ rows and $m$ columns) is the partition $(m^{n-m})$. Empty products equal~$1$, and we write $\mu \cup \nu$ for the partition obtained by taking the multiset union of the parts of $\mu$ and $\nu$, sorted in weakly decreasing order (with $\mu^{\cup b}$ denoting the multiset union of $b$ copies of $\mu$, and $0\mu$ or $\mu^{\cup 0}$ denoting $\emptyset$).
+
+Following Tripathy~\cite{Tripathy2016}, for positive integers $m$ and $n = km$ with $k \ge 2$, set $C = n - m = (k-1)m$, $L = 2(k-1)$, $R = (C^m)$, and define
+\[
+g(m, n) = \langle s_{(m^C)} s_{(C^m)},\, s_{(m^m)}^{L} \rangle.
+\]
+Let $\Delta : \Lambda \to \Lambda \otimes_{\Z} \Lambda$ be the symmetric-function coproduct, which satisfies the rectangular complement identity
+\[
+\Delta(s_{(m^m)}) = \sum_{\lambda \subseteq (m^m)} s_\lambda \otimes s_{\lambda^*},
+\]
+where $\lambda \subseteq (m^m)$ ranges over all partitions with $\ell(\lambda) \le m$ and $\lambda_1 \le m$ (including $\emptyset$ and $(m^m)$). Define the square pullback element in $\Lambda \otimes_{\Z} \Lambda$ (writing $s_\lambda s'_\mu$ for $s_\lambda \otimes s_\mu$):
 \begin{equation}\label{eq:Fm-def}
-F_m(x; y) = \sum_{\lambda \subset m^m} s_\lambda(x)\, s_{\tilde{\lambda}^*}(y) = \prod_{i=1}^m \prod_{j=1}^m (x_i + y_j),
+F_m = (1 \otimes \omega)\Delta(s_{(m^m)}) = \sum_{\lambda \subseteq (m^m)} s_\lambda s'_{\tilde{\lambda}^*}.
 \end{equation}
-where the second equality holds after specializing to $m$ variables $x = (x_1,\dots,x_m)$ and $m$ variables $y = (y_1,\dots,y_m)$ (the dual Cauchy identity). Note that Proposition~3 and Conjecture~4 of~\cite{Tripathy2016} contain a minor typographical slip writing $\lambda \subset (n-m)^m$ in place of $\lambda \subset m^m$; the intended domain is the square $m \times m$ as established in Theorem~8 and Section~4 of~\cite{Tripathy2016} and confirmed by the degree identity $L \cdot m^2 = 2(k-1)m^2 = 2m(n-m) = \deg(s_{(n-m)^m} s'_{(n-m)^m})$. (If one literally summed over $\lambda \subset (n-m)^m$ with $\tau$ in the $m \times (n-m)$ rectangle, the single-variable degree of each summand would be $m(n-m)$ and the inner product with $s_{(n-m)^m} s'_{(n-m)^m}$ would not even match the $m \times m$ pullback formula.) Under this intended definition,
+Because $\Delta$ and $1 \otimes \omega$ are ring homomorphisms, $\omega$ is self-adjoint for the Hall inner product, $\omega(s_R) = s_{\tilde{R}} = s_{(m^C)}$, and $\Delta$ is adjoint to multiplication in $\Lambda$, we obtain the exact identity
 \begin{equation}\label{eq:g-Fm}
-g(m, n) = \left\langle F_m^{L},\, s_{(n-m)^m} s'_{(n-m)^m} \right\rangle.
+\langle F_m^L,\, s_R s'_R \rangle
+= \langle (1 \otimes \omega)\Delta(s_{(m^m)}^L),\, s_R \otimes s_R \rangle
+= \langle \Delta(s_{(m^m)}^L),\, s_R \otimes s_{\tilde{R}} \rangle
+= \langle s_{(m^m)}^L,\, s_R s_{\tilde{R}} \rangle
+= g(m, n).
+\end{equation}
+In two finite alphabets $x = (x_1,\dots,x_m)$ and $y = (y_1,\dots,y_m)$, the dual Cauchy identity gives
+\begin{equation}\label{eq:Fm-prod}
+F_m(x; y) = \prod_{i=1}^m \prod_{j=1}^m (x_i + y_j).
 \end{equation}
 
-Expand $F_m$ in the elementary basis of $\Lambda \otimes_{\Z} \Lambda$:
-\begin{equation}\label{eq:Fm-e}
-F_m = \sum_{\mu,\nu} c^{(m)}_{\mu,\nu}\, e_\mu e'_\nu,
+\begin{remark}[Printed vs.\ corrected rectangle in Proposition~3 and Conjecture~4]\label{rem:rect-correction}
+In Proposition~3 and Conjecture~4 of~\cite{Tripathy2016} (arXiv source \texttt{SchubertTrans.tex}), the pullback sum is written over $\lambda \subseteq (n-m)^m$ with the transpose dual taken inside that $m \times C$ rectangle. Under that literal rectangular interpretation, each summand $s_\lambda s'_{\tilde{\lambda}^*}$ has \emph{total degree} $mC$ across the two alphabets combined (with individual summands having varying bidegrees). Raising the sum to the power $L = 2(k-1)$ produces a homogeneous element of total degree $LmC$, whereas the target $s_R s'_R$ has total degree $2mC$. For every $k > 2$ we have $L > 2$, so every term pairs to zero by homogeneity. Accordingly, the literal rectangular statement is vacuous for $k > 2$; the mathematically intended statement is the square pullback $F_m$ in~\eqref{eq:Fm-def}, which satisfies~\eqref{eq:g-Fm} and agrees with Theorem~8 of~\cite{Tripathy2016}. Throughout this paper, we refer to the square pullback versions as \emph{corrected Conjecture~4} and \emph{corrected Conjecture~5}.
+\end{remark}
+
+\subsection{Specialized Elementary-Basis Expansion}
+
+In the full ring $\Lambda \otimes_{\Z} \Lambda$, the elementary-basis expansion of $F_m$ contains parts strictly larger than~$m$; for example, at $m = 2$, the term $s_{(2,2)} \otimes 1 = (e_2^2 - e_3 e_1) \otimes 1$ contributes $-e_{(3,1)} \otimes 1$. However, consider the specialization homomorphism
+\[
+\Phi_m : \Lambda \otimes_{\Z} \Lambda \longrightarrow \Z[e_1,\dots,e_m, e'_1,\dots,e'_m]
+\]
+sending $e_j \mapsto 0$ and $e'_j \mapsto 0$ for all $j > m$ (equivalently, specializing to $m$ variables in each alphabet), and write $\overline{F}_m = \Phi_m(F_m)$:
+\begin{equation}\label{eq:Fm-bar}
+\overline{F}_m = \sum_{\mu,\nu} c^{(m)}_{\mu,\nu}\, e_\mu e'_\nu \in \Z[e_1,\dots,e_m, e'_1,\dots,e'_m],
 \end{equation}
-where the sum runs over pairs of partitions $(\mu,\nu)$ with all parts at most $m$ and $|\mu| + |\nu| = m^2$. (In $m$ variables, $e_j(x_1,\dots,x_m) = 0$ for $j > m$, and any $e_\mu$ with a part exceeding $m$ pairs to $0$ with $s_{(n-m)^m}$ because $M^{es}_{\alpha,(n-m)^m} = K_{(m^{n-m}),\alpha} = 0$ whenever $\alpha_1 > m$.) Recall the change-of-basis relations (Macdonald~\cite{Macdonald}, I.6):
+where the sum runs over pairs of partitions $(\mu,\nu)$ with all parts at most~$m$ and $|\mu| + |\nu| = m^2$. Recall the change-of-basis relations (Macdonald~\cite{Macdonald}, I.6):
 \[
 s_\lambda = \sum_\mu M^{se}_{\lambda\mu}\, e_\mu, \qquad e_\alpha = \sum_\rho M^{es}_{\alpha\rho}\, s_\rho, \qquad M^{se} = J(K^T)^{-1}, \qquad M^{es} = K^T J,
 \]
-where $J_{\lambda\mu} = \delta_{\tilde{\lambda},\mu}$ and $K_{\rho,\alpha}$ is the Kostka number counting semistandard Young tableaux (SSYT) of shape $\rho$ and weight $\alpha$. In particular, for the rectangle $(n-m)^m$ (with $m$ rows and $n-m$ columns), its transpose is $m^{n-m}$ (with $n-m$ rows and $m$ columns), so
+where $J_{\lambda\mu} = \delta_{\tilde{\lambda},\mu}$ and $K_{\rho,\alpha}$ is the Kostka number counting semistandard Young tableaux (SSYT) of shape $\rho$ and weight $\alpha$. In particular, for $R = (C^m)$,
 \begin{equation}\label{eq:Mes-rect}
-M^{es}_{\alpha, (n-m)^m} = K_{m^{n-m}, \alpha} = K_{(m^{n-m}), \alpha}.
+M^{es}_{\alpha, R} = K_{(m^C),\, \alpha},
 \end{equation}
-Here we follow the partition notation $(m^{n-m})$ for the partition with $n-m$ parts each equal to $m$ (matching the notation of $K_{\rho,\alpha}$ where $\rho_1 = m$ and $\ell(\rho) = n-m$, so $\alpha_1 \le m$ is necessary for $K_{(m^{n-m}),\alpha} \ne 0$). To avoid any clash with Tripathy's notation $m^n$ (which denotes $n$ rows and $m$ columns), we explicitly write $(r^c)$ for the partition consisting of $c$ parts equal to~$r$ throughout our proofs, so the transpose of Tripathy's rectangle $(n-m)^m$ is the partition $(m^{n-m})$.
+which vanishes whenever $\alpha$ contains a part strictly exceeding~$m$ (since equal entries in an SSYT must occupy distinct columns, and $(m^C)$ has only $m$ columns). Because multiplication in $\Lambda$ preserves any factor $e_j$ with $j > m$, every term of $F_m^L$ arising from a factor with a part exceeding~$m$ pairs to~$0$ with $s_R s'_R$. Hence
+\begin{equation}\label{eq:g-Fm-bar}
+g(m, n) = \left\langle \overline{F}_m^L,\, s_R s'_R \right\rangle.
+\end{equation}
+Likewise, define the specialized Schur-to-elementary coefficients $\overline{M}^{se}_{\lambda\mu}$ by setting $e_j = 0$ for $j > m$ in $s_\lambda = \sum_\mu M^{se}_{\lambda\mu} e_\mu$; note that $\overline{M}^{se}_{\lambda\mu} = M^{se}_{\lambda\mu}$ whenever all parts of $\mu$ are at most~$m$ (and $\overline{M}^{se}_{\lambda\mu} = 0$ if $\mu_1 > m$). Thus $c^{(m)}_{\mu,\nu} = \sum_{\lambda \subseteq (m^m)} M^{se}_{\lambda\mu} M^{se}_{\tau(\lambda),\nu}$ for all $(\mu,\nu)$ with $\mu_1, \nu_1 \le m$.
 
-With this notation, the three conjectures of~\cite{Tripathy2016} (numbered~2, 4, and~5 because definitions, propositions, theorems, and conjectures share a single counter) read as follows for a prime $p$ and integers $1 \le e < f$, $m = p^e$, $n = p^f$, $k = p^{f-e}$, $L = 2(k-1)$:
+\subsection{Statement of Conjectures 2, 4, and 5}
+
+For a prime $p$ and integers $1 \le e < f$, let $m = p^e$, $n = p^f$, $k = p^{f-e}$, $C = n - m$, and $L = 2(k-1)$. The three conjectures of~\cite{Tripathy2016} (numbered~2, 4, and~5 because all theorem-like environments share one counter) are:
 \begin{itemize}[leftmargin=1.5em,itemsep=2pt]
 \item \textbf{Conjecture~2.} $\val_p g(p^e, p^f) = f - e$.
-\item \textbf{Conjecture~4 (grouped $e$-basis multinomial divisibility).} For every family of nonnegative integers $\{b_{\mu,\nu}\}$ summing to~$L$ over distinct pairs $(\mu,\nu)$ appearing in~\eqref{eq:Fm-e}, the paired multinomial term
+\item \textbf{Corrected Conjecture~4 (grouped $e$-basis multinomial divisibility).} For every family of nonnegative integers $\{b_{\mu,\nu}\}$ summing to~$L$ over distinct pairs $(\mu,\nu)$ appearing in~\eqref{eq:Fm-bar}, the paired multinomial term
 \begin{equation}\label{eq:conj4-term}
-T(\{b_{\mu,\nu}\}) = \binom{L}{\{b_{\mu,\nu}\}} \left(\prod_{\mu,\nu} \bigl(c^{(m)}_{\mu,\nu}\bigr)^{b_{\mu,\nu}}\right) K_{(m^{n-m}),\, \sum b_{\mu,\nu}\mu}\, K_{(m^{n-m}),\, \sum b_{\mu,\nu}\nu}
+T(\{b_{\mu,\nu}\}) = \binom{L}{\{b_{\mu,\nu}\}} \left(\prod_{\mu,\nu} \bigl(c^{(m)}_{\mu,\nu}\bigr)^{b_{\mu,\nu}}\right) K_{(m^C),\, \bigcup b_{\mu,\nu}\mu}\, K_{(m^C),\, \bigcup b_{\mu,\nu}\nu}
 \end{equation}
-is divisible by $p^{f-e}$. Here $\sum b_{\mu,\nu}\mu$ denotes the partition obtained by taking the multiset union of $b_{\mu,\nu}$ copies of the parts of $\mu$, sorted in weakly decreasing order.
-\item \textbf{Conjecture~5 (ungrouped triple version).} For every family of nonnegative integers $\{c_{\lambda\mu\nu}\}$ summing to~$L$ over triples $(\lambda,\mu,\nu)$ with $\lambda \subset m^m$, the term
+is divisible by $p^{f-e}$. Here $\bigcup b_{\mu,\nu}\mu$ denotes the multiset union over $(\mu,\nu)$ of $\mu^{\cup b_{\mu,\nu}}$, sorted in weakly decreasing order.
+\item \textbf{Corrected Conjecture~5 (ungrouped triple version).} Writing $A_{\lambda\mu\nu} = M^{se}_{\lambda\mu} M^{se}_{\tau(\lambda),\nu}$ for $\lambda \subseteq (m^m)$ and partitions $\mu,\nu$ with $\mu_1, \nu_1 \le m$, for every family of nonnegative integers $\{c_{\lambda\mu\nu}\}$ summing to~$L$, the term
 \begin{equation}\label{eq:conj5-term}
-\binom{L}{\{c_{\lambda\mu\nu}\}} \left(\prod_{\lambda,\mu,\nu} \bigl(M^{se}_{\lambda\mu}\, M^{se}_{\tilde{\lambda}^*\nu}\bigr)^{c_{\lambda\mu\nu}}\right) K_{(m^{n-m}),\, \sum c_{\lambda\mu\nu}\mu}\, K_{(m^{n-m}),\, \sum c_{\lambda\mu\nu}\nu}
+\binom{L}{\{c_{\lambda\mu\nu}\}} \left(\prod_{\lambda,\mu,\nu} A_{\lambda\mu\nu}^{c_{\lambda\mu\nu}}\right) K_{(m^C),\, \bigcup c_{\lambda\mu\nu}\mu}\, K_{(m^C),\, \bigcup c_{\lambda\mu\nu}\nu}
 \end{equation}
-is divisible by $p^{f-e}$. (Tripathy's printed formula in Conjecture~5 omits the exponent $c_{\lambda\mu\nu}$ inside the product; our disproof in Theorem~\ref{thm:c5-false} refutes both the intended expression~\eqref{eq:conj5-term} and the literal unexponentiated version.)
+is divisible by $p^{f-e}$. (The printed formula in \texttt{SchubertTrans.tex} omits the exponent $c_{\lambda\mu\nu}$ inside the product. For clarity, we also record the \emph{positive-support unexponentiated variant}, where the product is replaced by $\prod_{c_{\lambda\mu\nu} > 0} A_{\lambda\mu\nu}$; we do not assert a disproof for an unexponentiated product over a fixed ambient set of all nonzero triples.)
 \end{itemize}
 
-Tripathy proved Conjecture~2 for $p = 2, f = e + 1$ (Theorem~10 of~\cite{Tripathy2016}) and both Conjectures~2 and~4 for $p = 2, e = 1$ (Theorem~11 of~\cite{Tripathy2016}).
-
-\begin{remark}[Status of Conjecture~2]
-Our counterexamples in Theorems~\ref{thm:c4-false} and~\ref{thm:c5-false} show that term-by-term divisibility of the elementary-basis multinomial expansion fails catastrophically for $p=2$ and $f \ge 4$ (and already for $p=2, f=3$ in the ungrouped form). They do \emph{not} disprove Conjecture~2 itself, which asserts divisibility of the total sum $g(p^e, p^f)$ and remains open outside Tripathy's proved cases ($p=2, f=e+1$ and $p=2, e=1$).
+\begin{remark}[Exact status of Conjecture~2]\label{rem:conj2-status}
+Conjecture~2 asserts the \emph{exact valuation} $\val_p g(p^e, p^f) = f - e$. In Section~2 of~\cite{Tripathy2016}, Tripathy explains that Krashen's sharpness theorem for the index of $X_m(A_1) \times X_m(A_2)$ already establishes the lower bound $2^{f-e} \mid g(2^e, 2^f)$ for all $p = 2$, $1 \le e < f$. Tripathy proved exact equality for $(p,e,f) = (2,e,e+1)$ (Theorem~10) and both Conjecture~2 and corrected Conjecture~4 for $(p,e,f) = (2,1,f)$ (Theorem~11). Our term-level counterexamples in Theorems~\ref{thm:c4-false} and~\ref{thm:c5-false} do \emph{not} disprove Conjecture~2, whose exact-valuation claim remains open outside those proved cases (and odd-prime instances).
 \end{remark}
 
 \section{Main Results}
 
-We establish three theorems completely resolving Conjecture~4 for $p=2$ and refuting Conjecture~5.
+We establish three theorems completely classifying all $p = 2$ instances of corrected Conjecture~4 and refuting corrected Conjecture~5.
 
-\begin{theorem}[Conjecture~4 holds for all even $m$ and $k = 2$]\label{thm:c4-k2}
-Let $m \ge 2$ be any even integer and set $n = 2m$ ($k = 2$, $L = 2$). For every pair of indices $(\mu_1,\nu_1)$ and $(\mu_2,\nu_2)$ appearing in~\eqref{eq:Fm-e}, the corresponding grouped multinomial term $T(\{b_{\mu,\nu}\})$ in~\eqref{eq:conj4-term} is even. In particular, Conjecture~4 holds for all $(p,e,f) = (2,e,e+1)$ with $e \ge 1$.
+\begin{theorem}[Corrected Conjecture~4 holds for all even $m$ and $k = 2$]\label{thm:c4-k2}
+Let $m \ge 2$ be any even integer and set $n = 2m$ ($k = 2$, $C = m$, $L = 2$). For every family $\{b_{\mu,\nu}\}$ summing to~$2$ over pairs appearing in~\eqref{eq:Fm-bar}, the grouped multinomial term $T(\{b_{\mu,\nu}\})$ in~\eqref{eq:conj4-term} is even. In particular, corrected Conjecture~4 holds for all $(p,e,f) = (2,e,e+1)$ with $e \ge 1$.
 \end{theorem}
 
-\begin{theorem}[Conjecture~4 is false for $p=2$ and all $f \ge 4$, with unbounded deficit]\label{thm:c4-false}
-Let $f \ge 4$ be any integer and set $p = 2$, $e = 2$, $m = 4$, $n = 2^f$, $k = 2^{f-2}$, and $L = 2(k-1) = 2^{f-1} - 2$. Consider the two pairs
+\begin{theorem}[Complete $p = 2$ disproof region for corrected Conjecture~4]\label{thm:c4-false}
+Define the doubling map $D$ on partitions by $D(\gamma) = (2\gamma) \cup (2\gamma)$ (double every part and repeat each twice). Let $e \ge 2$ and $f \ge e + 2$ be any integers, and set $r = f - e \ge 2$, $m = 2^e$, $n = 2^f$, $k = 2^r$, $C = n - m = 2^e(k-1)$, and $L = 2(k-1) = 2^{r+1} - 2$. Starting from the base pairs at $m = 4$,
 \[
 (\mu_1, \nu_1) = ((3,3,2),\, (4,3,1)), \qquad (\mu_2, \nu_2) = ((4,3,1),\, (3,3,2)),
 \]
-with multiplicities $b_{\mu_1,\nu_1} = L - 1$ and $b_{\mu_2,\nu_2} = 1$. Then:
+define $(\mu_i^{(e)}, \nu_i^{(e)}) = (D^{e-2}(\mu_i),\, D^{e-2}(\nu_i))$ for $i = 1, 2$, and assign multiplicities $b_1 = L - 1$ and $b_2 = 1$. Then:
 \begin{enumerate}[leftmargin=2em,itemsep=2pt]
-\item $c^{(4)}_{\mu_1,\nu_1} = c^{(4)}_{\mu_2,\nu_2} = -1$.
-\item For $\alpha_k = (4, 3^{4k-5}, 2^{2k-3}, 1)$ and $\beta_k = (4^{2k-3}, 3^{2k-1}, 2, 1^{2k-3})$, both $K_{(4^{4k-4}), \alpha_k}$ and $K_{(4^{4k-4}), \beta_k}$ are odd for every $k = 2^r$ with $r = f - 2 \ge 2$.
-\item Consequently, the grouped term
+\item The pairs $(\mu_1^{(e)}, \nu_1^{(e)})$ and $(\mu_2^{(e)}, \nu_2^{(e)})$ are distinct, have parts at most $m$, satisfy $|\mu_i^{(e)}| + |\nu_i^{(e)}| = m^2$, and have odd coefficients $c^{(m)}_{\mu_i^{(e)}, \nu_i^{(e)}} \equiv 1 \pmod{2}$. At $e = 2$, $c^{(4)}_{\mu_1,\nu_1} = c^{(4)}_{\mu_2,\nu_2} = -1$.
+\item Setting $\alpha_k = (4, 3^{4k-5}, 2^{2k-3}, 1)$ and $\beta_k = (4^{2k-3}, 3^{2k-1}, 2, 1^{2k-3})$, the accumulated weights are $\alpha^{(e)}_k = D^{e-2}(\alpha_k)$ and $\beta^{(e)}_k = D^{e-2}(\beta_k)$, and both Kostka numbers $K_{(m^C),\, \alpha^{(e)}_k}$ and $K_{(m^C),\, \beta^{(e)}_k}$ are odd.
+\item Consequently, the grouped $(L-1,1)$ multinomial term $T_{e,f}$ satisfies
 \[
-T_f = L \cdot (-1)^L \cdot K_{(4^{4k-4}), \alpha_k}\, K_{(4^{4k-4}), \beta_k}
+\val_2(T_{e,f}) = \val_2(L) = 1 < f - e,
 \]
-satisfies $\val_2(T_f) = 1 < f - 2 = f - e$, so Conjecture~4 fails for $(p,e,f) = (2,2,f)$ with $2$-adic valuation deficit $(f-2) - 1 = f - 3 \to \infty$ as $f \to \infty$.
+giving exact $2$-adic valuation deficit $f - e - 1 \ge 1$.
 \end{enumerate}
-At the minimal case $f = 4$ ($m = 4, n = 16, k = 4, L = 6$), we have $K_{(4^{12}), \alpha_4} = 353{,}947$, $K_{(4^{12}), \beta_4} = 2{,}199$, and
+At the minimal case $(e,f) = (2,4)$ ($m = 4, n = 16, k = 4, L = 6$), we have $K_{(4^{12}), \alpha_4} = 353{,}947$, $K_{(4^{12}), \beta_4} = 2{,}199$, and
 \[
-T_4 = 6 \cdot (-1)^5 \cdot (-1) \cdot 353{,}947 \cdot 2{,}199 = 4{,}669{,}976{,}718 \equiv 2 \pmod{4}.
+T_{2,4} = 6 \cdot (-1)^5 \cdot (-1) \cdot 353{,}947 \cdot 2{,}199 = 4{,}669{,}976{,}718 \equiv 2 \pmod{4}.
 \]
 \end{theorem}
 
-\begin{theorem}[Conjecture~5 is false for all $p = 2$ and at $(p,e,f) = (3,1,2)$]\label{thm:c5-false}
+\begin{corollary}[Complete $p = 2$ classification of corrected Conjecture~4]\label{cor:p2-class}
+For $p = 2$ and integers $1 \le e < f$, corrected Conjecture~4 holds if and only if $e = 1$ or $f = e + 1$ (by Theorem~11 of~\cite{Tripathy2016} and Theorem~\ref{thm:c4-k2}), and fails for every pair with $e \ge 2$ and $f \ge e + 2$ (by Theorem~\ref{thm:c4-false}, with valuation deficit $f - e - 1 \ge 1$).
+\end{corollary}
+
+\begin{theorem}[Disproof of corrected Conjecture~5]\label{thm:c5-false}
 \leavevmode
 \begin{enumerate}[leftmargin=2em,itemsep=2pt]
-\item For every even integer $m = 2a \ge 2$ and every integer $k \ge 2$ ($n = km$, $L = 2(k-1)$), consider the single-triple family $c_{(m^a),(m^a),(m^a)} = L$ (with all other multiplicities~$0$). Since $\widetilde{(m^a)}^* = (a^m)$ inside $m \times m$, we have
+\item Let $m = 2a \ge 2$ be any even integer and let $k \ge 2$ ($n = km$, $C = (k-1)m$, $L = 2(k-1)$). Consider the single-triple family assigning multiplicity $c_{(m^a),(m^a),(m^a)} = L$ (and all other multiplicities~$0$). Inside the square $(m^m)$, $\widetilde{(m^a)}^* = (a^m)$, and we have
 \[
-M^{se}_{(m^a),(m^a)} = (-1)^a, \qquad M^{se}_{(a^m),(m^a)} = 1, \qquad K_{(m^{n-m}),\, (m^{aL})} = 1.
+M^{se}_{(m^a),(m^a)} = (-1)^a, \qquad M^{se}_{(a^m),(m^a)} = 1, \qquad K_{(m^C),\, (m^{aL})} = 1.
 \]
-Hence the term~\eqref{eq:conj5-term} equals $((-1)^a)^L = 1$ (and the literal unexponentiated version equals $(-1)^a$), neither of which is divisible by~$2^{f-e}$ when $(p,e,f) = (2,e,f)$ with $1 \le e < f$.
-\item At the smallest odd-prime case $(p,e,f) = (3,1,2)$ ($m = 3, n = 9, k = 3, L = 4$), consider the two-triple family with
+Therefore the exponentiated term~\eqref{eq:conj5-term} equals $((-1)^a)^L = 1$, and the positive-support unexponentiated variant equals $(-1)^a$. In particular, for every $(p,e,f) = (2,e,f)$ with $1 \le e < f$ (starting already at $m = 2, n = 4$), $2^{f-e} \ge 2$ divides neither~$1$ nor $(-1)^a$.
+\item At $(p,e,f) = (3,1,2)$ ($m = 3, n = 9, k = 3, C = 6, L = 4$), consider the two-triple family assigning
 \[
-c_{(3),(3),(3,3)} = 3, \qquad c_{(3,3,3),(3,3,3),\emptyset} = 1.
+c_{(3),(3),(3,3)} = 3, \qquad c_{(3,3,3),(3,3,3),\emptyset} = 1
 \]
-Here $\widetilde{(3)}^* = (2,2,2)$ and $\widetilde{(3,3,3)}^* = \emptyset$ inside $3 \times 3$, and we have $M^{se}_{(3),(3)} = M^{se}_{(2,2,2),(3,3)} = M^{se}_{(3,3,3),(3,3,3)} = M^{se}_{\emptyset,\emptyset} = 1$ and $K_{(3^6),(3^6)} = 1$. Hence both~\eqref{eq:conj5-term} and the literal unexponentiated version equal $\binom{4}{3,1} = 4 \equiv 1 \pmod{3}$, which is not divisible by~$3$.
+(and all other multiplicities~$0$). Inside $(3^3)$, $\widetilde{(3)}^* = (2,2,2)$ and $\widetilde{(3,3,3)}^* = \emptyset$, and we have $M^{se}_{(3),(3)} = M^{se}_{(2,2,2),(3,3)} = M^{se}_{(3,3,3),(3,3,3)} = M^{se}_{\emptyset,\emptyset} = 1$ and $K_{(3^6),(3^6)} = 1$. Both~\eqref{eq:conj5-term} and the positive-support unexponentiated variant equal $\binom{4}{3,1} = 4 \equiv 1 \pmod{3}$, which is not divisible by~$3$.
 \end{enumerate}
 \end{theorem}
 
-\section{Proof of \texorpdfstring{Theorem~\ref{thm:c4-k2}}{Theorem 2.1}}
+\section{Mod-2 Reduction Lemmas and Proof of Theorem~\ref{thm:c4-k2}}
 
-We first record the symmetry of $F_m$ that kills all odd diagonal terms, and then establish two exact $\F_2$ decimation lemmas (Lemmas~\ref{lem:A} and~\ref{lem:B}).
+We first record the symmetry of the diagonal coefficients $c^{(m)}_{\mu,\mu}$ (distinct from repeated-index multinomial terms $b_{\mu,\nu} = 2$), and then establish two exact $\F_2$ decimation lemmas (Lemmas~\ref{lem:A} and~\ref{lem:B}).
 
 \begin{lemma}[Parity of diagonal coefficients]\label{lem:diag}
-For every integer $m \ge 1$, the transpose dual $\tau(\lambda) = \tilde{\lambda}^*$ is a fixed-point-free involution on $\mathcal{P}(m,m)$. Consequently, for every partition $\mu$, the diagonal coefficient $c^{(m)}_{\mu,\mu}$ in~\eqref{eq:Fm-e} is even.
+For every integer $m \ge 1$, the transpose dual $\tau(\lambda) = \tilde{\lambda}^*$ is a fixed-point-free involution on $\mathcal{P}(m,m) = \{\lambda : \lambda \subseteq (m^m)\}$. Consequently, for every partition $\mu$ with $\mu_1 \le m$, the coefficient $c^{(m)}_{\mu,\mu}$ in~\eqref{eq:Fm-bar} is even.
 \end{lemma}
 
 \begin{proof}
-Represent a partition $\lambda \subset m^m$ by its Boolean indicator matrix $M_\lambda(r,c) \in \{0,1\}$ for $0 \le r, c < m$, where $M_\lambda(r,c) = 1$ if and only if $c < \lambda_{r+1}$. Transposing and complementing in $m \times m$ gives
+Represent $\lambda \in \mathcal{P}(m,m)$ by its Boolean indicator $M_\lambda(r,c) \in \{0,1\}$ for $0 \le r, c < m$, where $M_\lambda(r,c) = 1$ if and only if $c < \lambda_{r+1}$. Transposing and complementing in $m \times m$ gives
 \[
 M_{\tau(\lambda)}(r,c) = 1 - M_\lambda(m-1-c,\, m-1-r).
 \]
-Applying $\tau$ twice yields $M_{\tau(\tau(\lambda))}(r,c) = 1 - (1 - M_\lambda(r,c)) = M_\lambda(r,c)$, so $\tau$ is an involution. Evaluating at the anti-diagonal corner $(r,c) = (0, m-1)$ gives
-\[
-M_{\tau(\lambda)}(0, m-1) = 1 - M_\lambda(0, m-1) \ne M_\lambda(0, m-1),
-\]
-so $\tau$ has no fixed points. (This involution and lack of fixed points are also formalized in Lean as \texttt{tauMem\_invol} and \texttt{tauMem\_no\_fixed\_point}.)
+Applying $\tau$ twice yields $M_{\tau(\tau(\lambda))}(r,c) = 1 - (1 - M_\lambda(r,c)) = M_\lambda(r,c)$, so $\tau$ is an involution. Evaluating at $(r,c) = (0, m-1)$ gives $M_{\tau(\lambda)}(0, m-1) = 1 - M_\lambda(0, m-1) \ne M_\lambda(0, m-1)$, so $\tau$ has no fixed points. (Formalized in Lean as \texttt{tauMem\_invol} and \texttt{tauMem\_no\_fixed\_point}.)
 
-Expanding $F_m = \sum_{\lambda \subset m^m} s_\lambda s'_{\tau(\lambda)}$ in the elementary basis gives
-\[
-c^{(m)}_{\mu,\nu} = \sum_{\lambda \subset m^m} M^{se}_{\lambda,\mu}\, M^{se}_{\tau(\lambda),\nu}.
-\]
-When $\mu = \nu$, the fixed-point-free involution $\tau$ pairs every summand $\lambda$ with a distinct summand $\tau(\lambda)$ having the identical integer value $M^{se}_{\lambda,\mu} M^{se}_{\tau(\lambda),\mu}$. Thus $c^{(m)}_{\mu,\mu}$ is a sum of pairs of equal integers, hence even.
+In $c^{(m)}_{\mu,\mu} = \sum_{\lambda \in \mathcal{P}(m,m)} M^{se}_{\lambda,\mu}\, M^{se}_{\tau(\lambda),\mu}$, the fixed-point-free involution $\tau$ pairs every $\lambda$ with a distinct $\tau(\lambda)$ having the exact same integer summand, so $c^{(m)}_{\mu,\mu}$ is even.
 \end{proof}
 
-Now let $m = 2a$ be even, and define the ring homomorphism $\pi_{\mathrm{even}} : \Lambda \otimes \Lambda \to \Lambda \otimes \Lambda$ over $\F_2$ (on the polynomial subalgebra generated by $\{e_1,\dots,e_m, e'_1,\dots,e'_m\}$) by setting $e_{2r-1} \mapsto 0$ and $e'_{2s-1} \mapsto 0$ for all odd indices, while fixing all even-indexed generators $e_{2r}$ and $e'_{2s}$. For a partition $\alpha = (\alpha_1, \alpha_2, \dots)$, write $(2\alpha) \cup (2\alpha)$ for the partition obtained by doubling every part of $\alpha$ and repeating each resulting part twice.
+Now let $a \ge 1$ and define the ring homomorphism
+\[
+\pi_{\mathrm{even}} : \F_2[e_1,\dots,e_{2a}, e'_1,\dots,e'_{2a}] \longrightarrow \F_2[e_2, e_4, \dots, e_{2a},\, e'_2, e'_4, \dots, e'_{2a}]
+\]
+by setting $e_{2r-1} \mapsto 0$ and $e'_{2s-1} \mapsto 0$ for all odd indices ($1 \le r, s \le a$) while fixing all even-indexed generators. Recall $D(\alpha) = (2\alpha) \cup (2\alpha)$.
 
-\begin{lemma}[Even-part projection of $F_{2a}$ mod~$2$]\label{lem:A}
+\begin{lemma}[Even-part projection of $\overline{F}_{2a}$ mod~$2$]\label{lem:A}
 For every integer $a \ge 1$, inside the polynomial ring
 $\F_2[e_2, e_4, \dots, e_{2a},\, e'_2, e'_4, \dots, e'_{2a}]$ we have
 \[
-\pi_{\mathrm{even}}\!\bigl(F_{2a}\bigr) \equiv \sum_{\alpha,\beta} c^{(a)}_{\alpha,\beta}\, e_{(2\alpha) \cup (2\alpha)}\, e'_{(2\beta) \cup (2\beta)} \pmod{2}.
+\pi_{\mathrm{even}}\!\bigl(\overline{F}_{2a} \bmod 2\bigr) = \sum_{\alpha,\beta} c^{(a)}_{\alpha,\beta}\, e_{D(\alpha)}\, e'_{D(\beta)} \pmod{2},
 \]
-In particular, if $\mu$ and $\nu$ have only even parts and $c^{(2a)}_{\mu,\nu}$ is odd, then both $\mu$ and $\nu$ have every part occurring with even multiplicity, and writing $\mu = (2\alpha) \cup (2\alpha)$ and $\nu = (2\beta) \cup (2\beta)$, the coefficient $c^{(a)}_{\alpha,\beta}$ is odd.
-\end{lemma}
-
-\begin{proof}
-Work over $\F_2$ in $2a$ variables $x = (x_1,\dots,x_{2a})$ and $2a$ variables $y = (y_1,\dots,y_{2a})$. Consider the algebra homomorphism $\psi : \F_2[x_1,\dots,x_{2a}, y_1,\dots,y_{2a}] \to \F_2[u_1,\dots,u_a, v_1,\dots,v_a]$ defined by
-\[
-\psi(x_{2i-1}) = \psi(x_{2i}) = u_i, \qquad \psi(y_{2j-1}) = \psi(y_{2j}) = v_j \qquad (1 \le i, j \le a).
-\]
-In terms of generating functions over $\F_2$,
-\[
-\sum_{r=0}^{2a} \psi(e_r(x))\, t^r = \prod_{i=1}^a (1 + u_i t)^2 = \prod_{i=1}^a (1 + u_i^2 t^2) = \sum_{r=0}^a e_r(u^2)\, t^{2r}.
-\]
-Hence $\psi(e_{2r-1}(x)) = 0$ and $\psi(e_{2r}(x)) = e_r(u^2)$, and identically $\psi(e'_{2s-1}(y)) = 0$ and $\psi(e'_{2s}(y)) = e_s(v^2)$. Because $e_1(u^2),\dots,e_a(u^2), e_1(v^2),\dots,e_a(v^2)$ are algebraically independent over $\F_2$, the restriction of $\psi$ to $\F_2[e_1,\dots,e_{2a}, e'_1,\dots,e'_{2a}]$ agrees precisely with $\pi_{\mathrm{even}}$ followed by the isomorphism sending $e_{2r} \mapsto e_r(u^2)$ and $e'_{2s} \mapsto e_s(v^2)$.
-
-On the other hand, applying $\psi$ to the product formula~\eqref{eq:Fm-def} over $\F_2$ yields
-\[
-\psi(F_{2a}(x;y)) = \prod_{i=1}^a \prod_{j=1}^a (u_i + v_j)^4 = \prod_{i=1}^a \prod_{j=1}^a (u_i^2 + v_j^2)^2 = \bigl(F_a(u^2; v^2)\bigr)^2.
-\]
-Expanding $F_a(u^2; v^2) \equiv \sum_{\alpha,\beta} c^{(a)}_{\alpha,\beta}\, e_\alpha(u^2) e'_\beta(v^2) \pmod{2}$ and using the Frobenius identity $(A + B)^2 \equiv A^2 + B^2 \pmod{2}$, we obtain
-\[
-\psi(F_{2a}(x;y)) \equiv \sum_{\alpha,\beta} c^{(a)}_{\alpha,\beta}\, e_\alpha(u^2)^2\, e'_\beta(v^2)^2 \pmod{2}.
-\]
-Pulling back via the isomorphism $e_r(u^2) \mapsto e_{2r}$, $e_s(v^2) \mapsto e'_{2s}$ gives $e_\alpha(u^2)^2 \mapsto e_{(2\alpha) \cup (2\alpha)}$ and $e'_\beta(v^2)^2 \mapsto e'_{(2\beta) \cup (2\beta)}$, completing the proof.
-\end{proof}
-
-\begin{lemma}[Parity of rectangular Kostka numbers with doubled weight]\label{lem:B}
-Let $a \ge 1$ be an integer and let $\mu$ be any partition with all parts at most $2a$ and $|\mu| = 2a^2$. Denote by $\mu \cup \mu$ the partition obtained by repeating each part of $\mu$ twice. Then:
+where the sum runs over pairs $(\alpha,\beta)$ with all parts at most~$a$ and $|\alpha| + |\beta| = a^2$. Consequently:
 \begin{enumerate}[leftmargin=2em,itemsep=2pt]
-\item If $\mu$ contains at least one odd part, then $K_{((2a)^{2a}),\, \mu \cup \mu} \equiv 0 \pmod{2}$.
-\item If every part of $\mu$ is even, writing $\mu = 2\gamma$, then
+\item If $\mu,\nu$ have only even parts (all at most $2a$) and $c^{(2a)}_{\mu,\nu}$ is odd, then $\mu = D(\alpha)$ and $\nu = D(\beta)$ for unique $(\alpha,\beta)$ with parts at most~$a$, and $c^{(a)}_{\alpha,\beta}$ is odd.
+\item Conversely, for every pair $(\alpha,\beta)$ with parts at most~$a$ and $|\alpha|+|\beta| = a^2$,
 \[
-K_{((2a)^{2a}),\, \mu \cup \mu} \equiv K_{(a^a),\, \gamma} \pmod{2}.
+c^{(2a)}_{D(\alpha),\, D(\beta)} \equiv c^{(a)}_{\alpha,\beta} \pmod{2}.
 \]
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
-We use the $2a$-variable representation
+Work over $\F_2$ in $2a$ variables $x = (x_1,\dots,x_{2a})$ and $y = (y_1,\dots,y_{2a})$, and define the algebra homomorphism $\psi : \F_2[x_1,\dots,x_{2a}, y_1,\dots,y_{2a}] \to \F_2[u_1,\dots,u_a, v_1,\dots,v_a]$ by $\psi(x_{2i-1}) = \psi(x_{2i}) = u_i$ and $\psi(y_{2j-1}) = \psi(y_{2j}) = v_j$ for $1 \le i,j \le a$. From the generating function
 \[
-K_{((2a)^{2a}),\, \mu \cup \mu} = [s_{(2a)^{2a}}(x_1,\dots,x_{2a})]\, e_\mu(x_1,\dots,x_{2a})^2.
+\sum_{r=0}^{2a} \psi(e_r(x))\, t^r = \prod_{i=1}^a (1 + u_i t)^2 = \prod_{i=1}^a (1 + u_i^2 t^2) = \sum_{r=0}^a e_r(u^2)\, t^{2r},
 \]
-Here $s_{(2a)^{2a}}(x_1,\dots,x_{2a}) = (x_1 \cdots x_{2a})^{2a}$ is the determinant of the $2a \times 2a$ matrix shifted by the staircase $\rho_{2a} = (2a-1, 2a-2, \dots, 0)$, so multiplying by the Vandermonde determinant $\Delta_{2a}(x) = \sum_{\pi \in \Sym_{2a}} \operatorname{sgn}(\pi) x^{\pi(\rho_{2a})}$ gives
-\[
-K_{((2a)^{2a}),\, \mu \cup \mu} \equiv \sum_{\pi \in \Sym_{2a}} [x^{(2a,\dots,2a) + \rho_{2a} - \pi(\rho_{2a})}]\, e_\mu(x)^2 \pmod{2}.
-\]
-In $\F_2[x_1,\dots,x_{2a}]$, the polynomial $e_\mu(x)^2 = e_\mu(x_1^2,\dots,x_{2a}^2)$ is supported solely on exponent vectors in $(2\Z)^{2a}$. Hence a permutation $\pi \in \Sym_{2a}$ can contribute a nonzero term only if every coordinate of $\rho_{2a} - \pi(\rho_{2a})$ is even, i.e., $\pi(\rho_{2a})_i \equiv (\rho_{2a})_i \pmod{2}$ for every $1 \le i \le 2a$. Since $\rho_{2a}$ alternates in parity, $\pi$ must preserve both the set of odd-indexed positions and the set of even-indexed positions. Write $\pi = (\pi_O, \pi_E) \in \Sym_a \times \Sym_a$, where we relabel the $a$ odd-indexed variables as $u = (u_1,\dots,u_a)$ and the $a$ even-indexed variables as $v = (v_1,\dots,v_a)$.
+we have $\psi(e_{2r-1}(x)) = 0$ and $\psi(e_{2r}(x)) = e_r(u^2)$, and identically $\psi(e'_{2s-1}(y)) = 0$ and $\psi(e'_{2s}(y)) = e_s(v^2)$. Because $e_1(u^2),\dots,e_a(u^2), e_1(v^2),\dots,e_a(v^2)$ are algebraically independent over $\F_2$, the restriction of $\psi$ to $\F_2[e_1,\dots,e_{2a}, e'_1,\dots,e'_{2a}]$ equals $\pi_{\mathrm{even}}$ followed by the isomorphism sending $e_{2r} \mapsto e_r(u^2)$ and $e'_{2s} \mapsto e_s(v^2)$.
 
-On odd positions, the entries of $\rho_{2a}$ are $(2a-1, 2a-3, \dots, 1) = 2\rho_a + (1,\dots,1)$, so $(2a,\dots,2a) + \rho_{2a}|_O - \pi_O(\rho_{2a}|_O) = 2((a,\dots,a) + \rho_a - \pi_O(\rho_a))$. On even positions, the entries of $\rho_{2a}$ are $(2a-2, 2a-4, \dots, 0) = 2\rho_a$, so $(2a,\dots,2a) + \rho_{2a}|_E - \pi_E(\rho_{2a}|_E) = 2((a,\dots,a) + \rho_a - \pi_E(\rho_a))$. Dividing every exponent by~$2$ gives, in $\F_2$,
-\begin{align*}
-K_{((2a)^{2a}),\, \mu \cup \mu}
-&\equiv \sum_{\pi_O, \pi_E \in \Sym_a} [u^{(a^a) + \rho_a - \pi_O(\rho_a)} v^{(a^a) + \rho_a - \pi_E(\rho_a)}]\, e_\mu(u, v) \\
-&\equiv [s_{(a^a)}(u)\, s_{(a^a)}(v)]\, e_\mu(u, v) \pmod{2}.
-\end{align*}
-Now expand each factor $e_r(u,v) = \sum_{j=0}^r e_j(u) e_{r-j}(v)$:
+On the other hand, applying $\psi$ to the product formula~\eqref{eq:Fm-prod} over $\F_2$ yields
 \[
-e_\mu(u, v) = \sum_{0 \le j_t \le \mu_t} \left(\prod_t e_{j_t}(u)\right) \left(\prod_t e_{\mu_t - j_t}(v)\right).
+\psi(\overline{F}_{2a}) = \prod_{i=1}^a \prod_{j=1}^a (u_i + v_j)^4 = \prod_{i=1}^a \prod_{j=1}^a (u_i^2 + v_j^2)^2 = \bigl(\overline{F}_a(u^2; v^2)\bigr)^2.
 \]
-Consider the coefficient of $s_{(a^a)}(u) s_{(a^a)}(v)$ in each summand. The map $j_t \mapsto \mu_t - j_t$ is an involution on the indexing tuples $(j_t)$ that swaps the $u$-factor and the $v$-factor, leaving the coefficient of $s_{(a^a)}(u) s_{(a^a)}(v)$ unchanged. Modulo~$2$, every non-fixed tuple cancels with its partner. A tuple is fixed if and only if $j_t = \mu_t - j_t$, i.e., $2 j_t = \mu_t$, for every~$t$.
-\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
-\item If any $\mu_t$ is odd, no fixed point exists, so $K_{((2a)^{2a}),\, \mu \cup \mu} \equiv 0 \pmod{2}$.
-\item If every $\mu_t = 2\gamma_t$ is even, the unique fixed point is $j_t = \gamma_t$ for all~$t$, whose contribution is
+Using $(A+B)^2 = A^2 + B^2$ in characteristic~$2$ gives $\psi(\overline{F}_{2a}) = \sum_{\alpha,\beta} c^{(a)}_{\alpha,\beta}\, e_\alpha(u^2)^2 e'_\beta(v^2)^2 \pmod{2}$. Applying the inverse isomorphism $e_r(u^2) \mapsto e_{2r}$, $e_s(v^2) \mapsto e'_{2s}$ maps $e_\alpha(u^2)^2 \mapsto e_{D(\alpha)}$ and $e'_\beta(v^2)^2 \mapsto e'_{D(\beta)}$, proving the identity and both consequences.
+\end{proof}
+
+\begin{lemma}[Generalized rectangular Kostka parity under weight doubling]\label{lem:B}
+Let $m, C \ge 1$ be integers, and let $\mu$ be any partition of size $2mC$ with all parts at most~$2m$. Then:
+\begin{enumerate}[leftmargin=2em,itemsep=2pt]
+\item If $\mu$ contains at least one odd part, then $K_{((2m)^{2C}),\, \mu \cup \mu} \equiv 0 \pmod{2}$.
+\item If every part of $\mu$ is even, writing $\mu = 2\gamma$ (so $\mu \cup \mu = D(\gamma)$, where $|\gamma| = mC$ and all parts of $\gamma$ are at most~$m$), then
 \[
-\bigl([s_{(a^a)}(u)]\, e_\gamma(u)\bigr)\bigl([s_{(a^a)}(v)]\, e_\gamma(v)\bigr) = \bigl(K_{(a^a), \gamma}\bigr)^2 \equiv K_{(a^a), \gamma} \pmod{2}. \qedhere
+K_{((2m)^{2C}),\, D(\gamma)} \equiv K_{(m^C),\, \gamma} \pmod{2}.
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+In $2m$ variables $x = (x_1,\dots,x_{2m})$, let $\rho_{2m} = (2m-1, 2m-2, \dots, 0)$ be the staircase partition and $\Delta_{2m}(x) = \det(x_i^{(\rho_{2m})_j}) = \sum_{\pi \in \Sym_{2m}} \operatorname{sgn}(\pi) x^{\pi(\rho_{2m})}$ the Vandermonde determinant. By the Weyl alternant formula, $s_{((2C)^{2m})}(x) = (x_1 \cdots x_{2m})^{2C} = \det(x_i^{2C + (\rho_{2m})_j}) / \Delta_{2m}(x)$. Expanding $\Delta_{2m}(x) e_\mu(x)^2 = \sum_\lambda K_{\tilde{\lambda}, \mu \cup \mu} \det(x_i^{\lambda_j + (\rho_{2m})_j})$, since $(2C,\dots,2C) + \rho_{2m}$ is strictly decreasing, it uniquely selects $\lambda = ((2C)^{2m})$, yielding
+\[
+K_{((2m)^{2C}),\, \mu \cup \mu} = [x^{(2C,\dots,2C) + \rho_{2m}}]\bigl(\Delta_{2m}(x)\, e_\mu(x)^2\bigr)
+\equiv \sum_{\pi \in \Sym_{2m}} [x^{(2C,\dots,2C) + \rho_{2m} - \pi(\rho_{2m})}]\, e_\mu(x)^2 \pmod{2}.
+\]
+In $\F_2[x_1,\dots,x_{2m}]$, $e_\mu(x)^2 = e_\mu(x_1^2,\dots,x_{2m}^2)$ is supported solely on $(2\Z)^{2m}$. Therefore a permutation $\pi \in \Sym_{2m}$ contributes only if $\pi(\rho_{2m})_i \equiv (\rho_{2m})_i \pmod{2}$ for every~$i$, meaning $\pi = (\pi_O, \pi_E) \in \Sym_m \times \Sym_m$ preserves odd-indexed and even-indexed positions separately. Relabel the odd-indexed variables as $u = (x_1, x_3, \dots, x_{2m-1})$ and the even-indexed variables as $v = (x_2, x_4, \dots, x_{2m})$. Since $\rho_{2m}|_O = 2\rho_m + (1,\dots,1)$ and $\rho_{2m}|_E = 2\rho_m$, in both subsets the difference satisfies
+\[
+(2C,\dots,2C) + \rho_{2m}|_O - \pi_O(\rho_{2m}|_O) = 2\bigl((C^m) + \rho_m - \pi_O(\rho_m)\bigr),
+\]
+and similarly on even positions. Halving every exponent gives, in $\F_2[u_1,\dots,u_m, v_1,\dots,v_m]$,
+\begin{align*}
+K_{((2m)^{2C}),\, \mu \cup \mu}
+&\equiv \sum_{\pi_O,\pi_E \in \Sym_m} [u^{(C^m)+\rho_m-\pi_O(\rho_m)} v^{(C^m)+\rho_m-\pi_E(\rho_m)}]\, e_\mu(u,v) \\
+&\equiv [s_{(C^m)}(u)\, s_{(C^m)}(v)]\, e_\mu(u,v) \pmod{2},
+\end{align*}
+where the last congruence applies the same alternant extraction independently in the symmetric variable sets $u$ and~$v$.
+
+Now expand each factor $e_{\mu_t}(u,v) = \sum_{j_t=0}^{\mu_t} e_{j_t}(u) e_{\mu_t - j_t}(v)$:
+\[
+e_\mu(u,v) = \sum_{0 \le j_t \le \mu_t} \left(\prod_t e_{j_t}(u)\right)\left(\prod_t e_{\mu_t - j_t}(v)\right).
+\]
+The involution $j_t \mapsto \mu_t - j_t$ exchanges the $u$- and $v$-factors and hence preserves the coefficient of $s_{(C^m)}(u) s_{(C^m)}(v)$. Modulo~$2$, all non-fixed tuples cancel in pairs. A tuple is fixed if and only if $2j_t = \mu_t$ for every~$t$:
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+\item If some $\mu_t$ is odd, there is no fixed point, giving $K_{((2m)^{2C}),\, \mu \cup \mu} \equiv 0 \pmod{2}$.
+\item If $\mu = 2\gamma$ has only even parts, the unique fixed point $j_t = \gamma_t$ contributes
+\[
+\bigl([s_{(C^m)}(u)] e_\gamma(u)\bigr)\bigl([s_{(C^m)}(v)] e_\gamma(v)\bigr) = K_{(m^C), \gamma}^2 \equiv K_{(m^C), \gamma} \pmod{2}. \qedhere
 \]
 \end{itemize}
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:c4-k2}]
-For $k = 2$ and $L = 2$, the multinomial coefficient $\binom{2}{\{b_{\mu,\nu}\}}$ equals~$2$ for any pair of distinct indices $(\mu_1,\nu_1) \ne (\mu_2,\nu_2)$, so every off-diagonal term is trivially even. It remains to show that every diagonal term ($b_{\mu,\nu} = 2$), namely
+For $k = 2$ ($C = m$, $L = 2$), any pair of distinct indices $(\mu_1,\nu_1) \ne (\mu_2,\nu_2)$ carries multinomial factor $\binom{2}{1,1} = 2$, so its term is even. It remains to show that no repeated-index term ($b_{\mu,\nu} = 2$),
 \[
-T_{\mathrm{diag}}(m; \mu, \nu) = \bigl(c^{(m)}_{\mu,\nu}\bigr)^2\, K_{(m^m),\, \mu \cup \mu}\, K_{(m^m),\, \nu \cup \nu},
+\bigl(c^{(m)}_{\mu,\nu}\bigr)^2\, K_{(m^m),\, \mu \cup \mu}\, K_{(m^m),\, \nu \cup \nu},
 \]
-is even whenever $m$ is even. Equivalently, we must show that there is no triple $(m, \mu, \nu)$ with $m$ even such that $c^{(m)}_{\mu,\nu}$, $K_{(m^m),\, \mu \cup \mu}$, and $K_{(m^m),\, \nu \cup \nu}$ are all simultaneously odd.
-
-Suppose for contradiction that such a triple exists, and choose one minimizing $m$ (or equivalently minimizing $\val_2(m) \ge 1$). Write $m = 2a$ with $a \ge 1$.
+is odd for even~$m$. Suppose for contradiction that there exists a triple $(m,\mu,\nu)$ with $m$ even such that $c^{(m)}_{\mu,\nu}$, $K_{(m^m), \mu \cup \mu}$, and $K_{(m^m), \nu \cup \nu}$ are all odd, and choose one minimizing~$m$. Write $m = 2a$ with $a \ge 1$. Since the two Kostka numbers are nonzero, we have $2|\mu| = 2|\nu| = m^2$, so $|\mu| = |\nu| = 2a^2 = 2 \cdot a \cdot a$ (note $\mu_1, \nu_1 \le 2a$ since $(\mu,\nu)$ appears in $\overline{F}_{2a}$).
 \begin{enumerate}[leftmargin=2em,itemsep=2pt]
-\item By Lemma~\ref{lem:B}(1), since $K_{((2a)^{2a}),\, \mu \cup \mu}$ and $K_{((2a)^{2a}),\, \nu \cup \nu}$ are both odd, all parts of $\mu$ and $\nu$ must be even.
-\item Since $\mu$ and $\nu$ have only even parts and $c^{(2a)}_{\mu,\nu}$ is odd, Lemma~\ref{lem:A} implies that $\mu = (2\alpha) \cup (2\alpha)$ and $\nu = (2\beta) \cup (2\beta)$ for some partitions $\alpha, \beta$ with all parts at most~$a$ and $|\alpha| + |\beta| = a^2$, and moreover $c^{(a)}_{\alpha,\beta}$ is odd.
-\item Applying Lemma~\ref{lem:B}(2) to $\mu = 2(\alpha \cup \alpha)$ and $\nu = 2(\beta \cup \beta)$ gives
+\item By Lemma~\ref{lem:B}(1) (with $C = a$), both $\mu$ and $\nu$ must have only even parts.
+\item By Lemma~\ref{lem:A}(1), since $c^{(2a)}_{\mu,\nu}$ is odd, we can write $\mu = D(\alpha) = 2(\alpha \cup \alpha)$ and $\nu = D(\beta) = 2(\beta \cup \beta)$ for partitions $\alpha, \beta$ with parts at most~$a$, and $c^{(a)}_{\alpha,\beta}$ is odd.
+\item By Lemma~\ref{lem:B}(2) (with $m = C = a$ applied to $\gamma = \alpha \cup \alpha$ and $\gamma = \beta \cup \beta$),
 \[
-K_{(a^a),\, \alpha \cup \alpha} \equiv K_{((2a)^{2a}),\, \mu \cup \mu} \equiv 1 \pmod{2}, \qquad K_{(a^a),\, \beta \cup \beta} \equiv K_{((2a)^{2a}),\, \nu \cup \nu} \equiv 1 \pmod{2}.
+K_{(a^a),\, \alpha \cup \alpha} \equiv K_{((2a)^{2a}),\, \mu \cup \mu} \equiv 1 \pmod{2}, \qquad
+K_{(a^a),\, \beta \cup \beta} \equiv K_{((2a)^{2a}),\, \nu \cup \nu} \equiv 1 \pmod{2}.
 \]
-Note that for $K_{(a^a),\, \alpha \cup \alpha} \ne 0$ and $K_{(a^a),\, \beta \cup \beta} \ne 0$ we must have $2|\alpha| = a^2$ and $2|\beta| = a^2$, so $|\alpha| = |\beta| = a^2/2$.
-\item If $a$ is even, then $(a, \alpha, \beta)$ is a strictly smaller counterexample, contradicting the minimality of~$m$.
-\item If $a$ is odd, then $a^2$ is odd, contradicting $|\alpha| = a^2/2 \in \Z$.
+\item If $a$ is even, then $(a,\alpha,\beta)$ is a strictly smaller counterexample ($a < 2a = m$), contradicting the minimality of~$m$.
+\item If $a$ is odd, then $K_{(a^a), \alpha \cup \alpha} \ne 0$ implies $2|\alpha| = a^2$, contradicting the oddness of $a^2$.
 \end{enumerate}
-(Note that Lemma~\ref{lem:diag} is not even needed for the $k=2$ induction above, though it independently rules out $\mu = \nu$ even before applying Lemma~\ref{lem:A}.) In both cases we reach a contradiction. Hence every grouped term of $F_m^2$ paired with $s_{(m^m)} s'_{(m^m)}$ is even.
+(Note also that Lemma~\ref{lem:diag} independently rules out $\mu = \nu$.) Hence every grouped term of $\overline{F}_m^2$ paired with $s_{(m^m)} s'_{(m^m)}$ is even.
 \end{proof}
 
 \section{Proof of \texorpdfstring{Theorem~\ref{thm:c4-false}}{Theorem 2.2}}
 
-Throughout this section, $m = 4$, $k = 2^r$ with $r = f - 2 \ge 2$, $n = 4k = 2^f$, $C = n - m = 4k - 4$, and $L = 2(k-1) = 2^{r+1} - 2$.
+We first establish the base case $e = 2$ ($m = 4$, $k = 2^r$ with $r = f - 2 \ge 2$, $C_0 = 4k - 4$, $L = 2k - 2 = 2^{r+1} - 2$), and then lift to all $e \ge 2$ via Lemmas~\ref{lem:A}(2) and~\ref{lem:B}(2).
 
-\subsection{Step 1: Exact coefficients \texorpdfstring{$c^{(4)}_{\mu_1,\nu_1} = c^{(4)}_{\mu_2,\nu_2} = -1$}{c = -1}}
+\subsection{Step 1: Base coefficients \texorpdfstring{$c^{(4)}_{\mu_1,\nu_1} = c^{(4)}_{\mu_2,\nu_2} = -1$}{c = -1}}
 
-By the symmetry $F_4(x;y) = F_4(y;x)$, we have $c^{(4)}_{(3,3,2),(4,3,1)} = c^{(4)}_{(4,3,1),(3,3,2)}$. We compute $c^{(4)}_{(4,3,1),(3,3,2)}$ explicitly in four variables $x = (x_1,x_2,x_3,x_4)$ and $y = (y_1,y_2,y_3,y_4)$. Expanding the product~\eqref{eq:Fm-def} first in the $x$-variables gives
+By the symmetry $\overline{F}_4(x;y) = \overline{F}_4(y;x)$, we have $c^{(4)}_{(3,3,2),(4,3,1)} = c^{(4)}_{(4,3,1),(3,3,2)}$. Expanding~\eqref{eq:Fm-prod} in four variables $x = (x_1,x_2,x_3,x_4)$ and $y = (y_1,y_2,y_3,y_4)$ gives
 \[
-F_4(x;y) = \prod_{i=1}^4 \left(\sum_{r=0}^4 x_i^r\, e_{4-r}(y)\right) = \sum_{4 \ge \gamma_1 \ge \gamma_2 \ge \gamma_3 \ge \gamma_4 \ge 0} m_\gamma(x)\, e_{\bar{\gamma}}(y),
+\overline{F}_4(x;y) = \prod_{i=1}^4 \left(\sum_{s=0}^4 x_i^s\, e_{4-s}(y)\right) = \sum_{4 \ge \gamma_1 \ge \gamma_2 \ge \gamma_3 \ge \gamma_4 \ge 0} m_\gamma(x)\, e_{\bar{\gamma}}(y),
 \]
-where $\bar{\gamma}$ is the partition formed by the positive integers in $\{4 - \gamma_i : 1 \le i \le 4\}$ (with $e_0 = 1$). Since the target partition $\nu_2 = (3,3,2)$ arises uniquely from $\{4 - \gamma_i\} = \{3,3,2,0\}$, i.e., $\gamma = (4,2,1,1)$, the coefficient $c^{(4)}_{(4,3,1),(3,3,2)}$ equals the coefficient of $e_{(4,3,1)}(x)$ in the elementary-basis expansion of $m_{(4,2,1,1)}(x)$ in $\Z[x_1,x_2,x_3,x_4]^{\Sym_4}$.
+where $\bar{\gamma}$ is the partition formed by the positive integers in the multiset $\{4 - \gamma_i : 1 \le i \le 4\}$ (with $e_0 = 1$). The target $\nu_2 = (3,3,2)$ arises uniquely from the multiset $\{3,3,2,0\}$, i.e., $\gamma = (4,2,1,1)$. Hence $c^{(4)}_{(4,3,1),(3,3,2)}$ equals the coefficient of $e_{(4,3,1)}(x)$ in the four-variable elementary expansion of $m_{(4,2,1,1)}(x)$.
 
-Using the power-sum identities $p_3 = e_1^3 - 3e_1 e_2 + 3e_3$ and $p_4 = e_1^4 - 4e_1^2 e_2 + 2e_2^2 + 4e_1 e_3 - 4e_4$, we have in $\Lambda$ (and hence in four variables):
+In the polynomial ring $\Z[x_1,x_2,x_3,x_4]^{\Sym_4}$, using $e_1 p_3 - p_4 = m_{(3,1)}$ together with Newton's identities $p_3 = e_1^3 - 3e_1 e_2 + 3e_3$ and $p_4 = e_1^4 - 4e_1^2 e_2 + 2e_2^2 + 4e_1 e_3 - 4e_4$, we obtain
 \[
-m_{(3,1)} = e_1 p_3 - p_4 = e_1^2 e_2 - 2e_2^2 - e_1 e_3 + 4e_4.
+m_{(3,1)}(x) = e_1^2 e_2 - 2e_2^2 - e_1 e_3 + 4e_4.
 \]
-(Indeed, $e_1 p_3 = \sum_i x_i \sum_j x_j^3 = \sum_i x_i^4 + \sum_{i \ne j} x_i^3 x_j = p_4 + m_{(3,1)}$.) Multiplying by $e_4(x) = x_1 x_2 x_3 x_4$ yields the exact four-variable identity
+Multiplying by $e_4(x) = x_1 x_2 x_3 x_4$ yields the four-variable identity
 \[
 m_{(4,2,1,1)}(x) = e_4(x)\, m_{(3,1)}(x) = e_{(4,2,1,1)}(x) - 2e_{(4,2,2)}(x) - e_{(4,3,1)}(x) + 4e_{(4,4)}(x).
 \]
 Reading off the coefficient of $e_{(4,3,1)}(x)$ gives
 \[
-c^{(4)}_{(3,3,2),(4,3,1)} = c^{(4)}_{(4,3,1),(3,3,2)} = -1,
+c^{(4)}_{(3,3,2),(4,3,1)} = c^{(4)}_{(4,3,1),(3,3,2)} = -1.
 \]
-independently verified in \texttt{verify\_zero\_float.py} by both \texttt{m\_to\_e\_in\_mvars} and the Jacobi-Trudi expansion \texttt{build\_Fm\_e(4)}.
-Check $m_{(3,1)}$ by evaluating at $(1,1,1,1)$:
-LHS $= 12$. RHS $= 4^2 \cdot 6 - 2 \cdot 6^2 - 4 \cdot 4 + 4 \cdot 1 = 96 - 72 - 16 + 4 = 12$!
-Check at $(2,1,0,0)$:
-LHS $= 2^3 \cdot 1 + 1^3 \cdot 2 = 10$. RHS $= 3^2 \cdot 2 - 2 \cdot 2^2 - 0 + 0 = 18 - 8 = 10$!
-Check at $(1,1,1,0)$:
-LHS $= 6$. RHS $= 9 \cdot 3 - 2 \cdot 9 - 3 \cdot 1 + 0 = 27 - 18 - 3 = 6$!
-Check at $(t,1,0,0)$:
-LHS $= t^3 + t$. RHS $= (t+1)^2 t - 2 t^2 = t^3 + 2t^2 + t - 2t^2 = t^3 + t$!
-**EXACT!!** And we can also check $m_{(4,3,1,0)} = m_{(4,3,1)}$? Notice $F_4$ gives $[m_{(4,2,1,1)}(x) e_{(4,3,1)}(y)]$ has coefficient $1$, and in the expansion of $m_{(4,2,1,1)}(x)$ into $e_\mu(x)$, the coefficient of $e_{(4,3,1)}(x)$ is $-1$, so $c^{(4)}_{(4,3,1),(4,3,1)}$? WAIT A SECOND!
-Check the pairing carefully!
-$m_{(4,2,1,1)}(x)$ multiplies $e_{\bar{\gamma}}(y)$ where $\bar{\gamma} = (4-4, 4-2, 4-1, 4-1) = (3,3,2)$!
-So $[e_{(4,3,1)}(x) e_{(3,3,2)}(y)] F_4(x;y) = [e_{(4,3,1)}(x)] m_{(4,2,1,1)}(x) = -1$!
-YES!! Exact match to the sign!
+(This four-variable identity is also asserted explicitly in \texttt{verify\_zero\_float.py} and cross-checked against the Jacobi-Trudi expansion \texttt{build\_Fm\_e(4)}.)
 
-\subsection{Step 2: Duality reduction for rectangular \texorpdfstring{$4$}{4}-row Kostka numbers}
+\subsection{Step 2: Duality reduction for rectangular \texorpdfstring{$4$}{4}-column Kostka numbers}
 
-\begin{lemma}[Rectangle-complement duality for $m = 4$]\label{lem:C}
-Let $C \ge 1$ be an integer and let $\alpha = (\alpha_1,\dots,\alpha_\ell)$ be a partition with parts in $\{1,2,3,4\}$ and $|\alpha| = 4C$. Set $C_2 = \ell - C$, and let $\bar{\alpha}$ be the partition formed by the positive numbers $\{4 - \alpha_t : 1 \le t \le \ell,\, \alpha_t < 4\}$ (so $|\bar{\alpha}| = 4C_2$). Then
+\begin{lemma}[Rectangle-complement duality for $4$-column shapes]\label{lem:C}
+Let $C \ge 1$ be an integer and let $\alpha = (\alpha_1,\dots,\alpha_\ell)$ be a partition with parts in $\{1,2,3,4\}$ and $|\alpha| = 4C$. Set $C_2 = \ell - C \ge 0$, and let $\bar{\alpha}$ be the partition obtained by taking the multiset of positive numbers $\{4 - \alpha_t : 1 \le t \le \ell,\, \alpha_t < 4\}$ with repetitions, sorted in weakly decreasing order (so $|\bar{\alpha}| = 4C_2$; when $C_2 = 0$, $\bar{\alpha} = \emptyset$ and $(4^0) = \emptyset$). Then
 \[
 K_{(4^C),\, \alpha} = K_{(4^{C_2}),\, \bar{\alpha}}.
 \]
 \end{lemma}
 
 \begin{proof}
-In four variables $x = (x_1, x_2, x_3, x_4)$, the Weyl formula for the Schur polynomial $s_{(C^4)}(x) = (x_1 x_2 x_3 x_4)^C$ together with $M^{es}_{\alpha,(C^4)} = K_{(4^C),\alpha}$ gives
+If $C_2 = 0$, then $\ell = C$ and $|\alpha| = 4C$ forces $\alpha = (4^C)$, giving $K_{(4^C),(4^C)} = 1 = K_{\emptyset,\emptyset}$. Assume $C_2 \ge 1$. In four variables $x = (x_1, x_2, x_3, x_4)$, the alternant formula of Lemma~\ref{lem:B} gives
 \[
-K_{(4^C),\alpha} = [x_1^{C+3} x_2^{C+2} x_3^{C+1} x_4^{C}] \left(\Delta(x) \prod_{t=1}^{\ell} e_{\alpha_t}(x)\right),
+K_{(4^C),\alpha} = [x_1^{C+3} x_2^{C+2} x_3^{C+1} x_4^{C}] \left(\Delta_4(x) \prod_{t=1}^{\ell} e_{\alpha_t}(x)\right).
 \]
-where $\Delta(x) = \prod_{1 \le i < j \le 4} (x_i - x_j)$. For every $a \in \{1,2,3,4\}$, factoring out $x_1 x_2 x_3 x_4$ yields $e_a(x) = (x_1 x_2 x_3 x_4)\, e_{4-a}(x^{-1})$, where $x^{-1} = (x_1^{-1}, x_2^{-1}, x_3^{-1}, x_4^{-1})$ and $e_0 = 1$. Therefore,
+For every $a \in \{1,2,3,4\}$, factoring out $x_1 x_2 x_3 x_4$ yields $e_a(x) = (x_1 x_2 x_3 x_4)\, e_{4-a}(x^{-1})$, where $x^{-1} = (x_1^{-1}, x_2^{-1}, x_3^{-1}, x_4^{-1})$ and $e_0 = 1$. Therefore,
 \[
-K_{(4^C),\alpha} = [x_1^{C+3-\ell} x_2^{C+2-\ell} x_3^{C+1-\ell} x_4^{C-\ell}] \left(\Delta(x) \prod_{\alpha_t < 4} e_{4-\alpha_t}(x^{-1})\right).
+K_{(4^C),\alpha} = [x_1^{C+3-\ell} x_2^{C+2-\ell} x_3^{C+1-\ell} x_4^{C-\ell}] \left(\Delta_4(x) \prod_{\alpha_t < 4} e_{4-\alpha_t}(x^{-1})\right).
 \]
-Substitute $y_i = x_i^{-1}$. Since $C_2 = \ell - C$ and $\Delta(y^{-1}) = (y_1 y_2 y_3 y_4)^{-3} (-1)^{\binom{4}{2}} \Delta(y) = (y_1 y_2 y_3 y_4)^{-3} \Delta(y)$, we obtain
+Substitute $y_i = x_i^{-1}$. Since $C_2 = \ell - C$ and $\Delta_4(y^{-1}) = (y_1 y_2 y_3 y_4)^{-3} \Delta_4(y)$ (because $(-1)^{\binom{4}{2}} = +1$), we obtain
 \[
-K_{(4^C),\alpha} = [y_1^{C_2} y_2^{C_2+1} y_3^{C_2+2} y_4^{C_2+3}] \left(\Delta(y) \prod_{\alpha_t < 4} e_{4-\alpha_t}(y)\right).
+K_{(4^C),\alpha} = [y_1^{C_2} y_2^{C_2+1} y_3^{C_2+2} y_4^{C_2+3}] \left(\Delta_4(y) \prod_{\alpha_t < 4} e_{4-\alpha_t}(y)\right).
 \]
-Finally, reversing the variables $(y_1,y_2,y_3,y_4) \mapsto (y_4,y_3,y_2,y_1)$ leaves $\prod e_{4-\alpha_t}(y)$ invariant and multiplies $\Delta(y)$ by $(-1)^{\binom{4}{2}} = +1$, giving
-\[
-K_{(4^C),\alpha} = [y_1^{C_2+3} y_2^{C_2+2} y_3^{C_2+1} y_4^{C_2}] \left(\Delta(y) \prod_{\alpha_t < 4} e_{4-\alpha_t}(y)\right) = K_{(4^{C_2}),\, \bar{\alpha}}. \qedhere
-\]
+Reversing the variables $(y_1,y_2,y_3,y_4) \mapsto (y_4,y_3,y_2,y_1)$ leaves $\prod e_{4-\alpha_t}(y)$ invariant and multiplies $\Delta_4(y)$ by $(-1)^{\binom{4}{2}} = +1$, giving $K_{(4^C),\alpha} = [y_1^{C_2+3} y_2^{C_2+2} y_3^{C_2+1} y_4^{C_2}] \bigl(\Delta_4(y) e_{\bar{\alpha}}(y)\bigr) = K_{(4^{C_2}), \bar{\alpha}}$.
 \end{proof}
 
 \subsection{Step 3: Exact \texorpdfstring{$\F_2$}{F2} Frobenius decimation automata}
 
 \begin{lemma}[Frobenius decimation over $\F_2$]\label{lem:D}
-Work in the Laurent polynomial ring $\F_2[y_1^{\pm 1}, \dots, y_4^{\pm 1}]$, and write $\mathbf{1} = (1,1,1,1)$ and $b_0 = (1, 0, -1, -2)$. Let $P_0, P_1, \dots, P_{r+1} \in \F_2[y_1, y_2, y_3, y_4]$ be polynomials with finite supports $\supp(P_j) \subset \Z_{\ge 0}^4$. Define finite sets $S_j \subset \Z^4$ inductively by
+Work in the Laurent polynomial ring $\F_2[y_1^{\pm 1}, \dots, y_4^{\pm 1}]$, and write $\mathbf{1} = (1,1,1,1)$ and $b_0 = (1, 0, -1, -2)$. Let $P_0, P_1, \dots, P_{r+1} \in \F_2[y_1, y_2, y_3, y_4]$ be polynomials with finite supports $\supp(P_j) \subset \Z_{\ge 0}^4$. Define finite sets $S_j \subset \Z^4$ for $0 \le j \le r+1$ inductively by
 \[
 S_0 = \{ b_0 - \pi : \pi \in \Sym_4 \},
 \]
 where $\pi$ runs over all $24$ permutations of $(0,1,2,3)$, and for $0 \le j \le r$,
-\[
-S_{j+1} = \left\{ \frac{u - d}{2} \in \Z^4 \;:\; \left|\bigl\{ (u, d) \in S_j \times \supp(P_j) : u - d \in (2\Z)^4,\; \tfrac{u-d}{2} = w \bigr\}\right| \equiv 1 \pmod{2} \right\}.
-\]
+\begin{equation}\label{eq:frob-rec}
+S_{j+1} = \left\{ w \in \Z^4 \;:\; \bigl|\bigl\{ (u, d) \in S_j \times \supp(P_j) : u - d = 2w \bigr\}\bigr| \equiv 1 \pmod{2} \right\}.
+\end{equation}
 Then for every integer $0 \le j \le r + 1$,
 \begin{equation}\label{eq:frob-inv}
-[y^{2^{r+1}\mathbf{1} + b_0}] \left( \Delta(y) \prod_{i=0}^{r+1} P_i(y)^{2^i} \right)
+[y^{2^{r+1}\mathbf{1} + b_0}] \left( \Delta_4(y) \prod_{i=0}^{r+1} P_i(y)^{2^i} \right)
 \equiv \sum_{u \in S_j} [y^{2^{r+1-j}\mathbf{1} + u}] \left( \prod_{i=j}^{r+1} P_i(y)^{2^{i-j}} \right) \pmod{2}.
 \end{equation}
 In particular, at $j = r + 1$,
 \begin{equation}\label{eq:frob-final}
-[y^{2^{r+1}\mathbf{1} + b_0}] \left( \Delta(y) \prod_{i=0}^{r+1} P_i(y)^{2^i} \right)
+[y^{2^{r+1}\mathbf{1} + b_0}] \left( \Delta_4(y) \prod_{i=0}^{r+1} P_i(y)^{2^i} \right)
 \equiv \left|\bigl\{ u \in S_{r+1} : \mathbf{1} + u \in \supp(P_{r+1}) \bigr\}\right| \pmod{2}.
 \end{equation}
 \end{lemma}
 
 \begin{proof}
-Because every monomial $y^v$ with $v \notin \Z_{\ge 0}^4$ has coefficient~$0$ in any ordinary polynomial $Q(y) \in \F_2[y_1,y_2,y_3,y_4]$, the Laurent identity $[y^{2w}] Q(y^2) = [y^w] Q(y)$ holds unconditionally for all $w \in \Z^4$ (including vectors with negative coordinates).
+For any polynomial $Q(y) \in \F_2[y_1,y_2,y_3,y_4]$, we have $[y^v] Q(y) = 0$ for all $v \notin \Z_{\ge 0}^4$, so the Laurent identity $[y^{2w}] Q(y^2) = [y^w] Q(y)$ holds unconditionally for all $w \in \Z^4$. We prove~\eqref{eq:frob-inv} by induction on~$j$. For $j = 0$, since $\Delta_4(y) \equiv \sum_{\pi \in \Sym_4} y^\pi \pmod{2}$, extracting the coefficient of $y^{2^{r+1}\mathbf{1} + b_0}$ matches the right-hand side of~\eqref{eq:frob-inv}.
 
-We prove~\eqref{eq:frob-inv} by induction on~$j$. For $j = 0$, since $\Delta(y) \equiv \sum_{\pi \in \Sym_4} y^\pi \pmod{2}$, extracting the coefficient of $y^{2^{r+1}\mathbf{1} + b_0}$ from $\Delta(y) \cdot R(y)$ yields $\sum_{\pi \in \Sym_4} [y^{2^{r+1}\mathbf{1} + b_0 - \pi}] R(y)$, which matches the right-hand side of~\eqref{eq:frob-inv}. (Note that $\pi$ running over permutations of $(0,1,2,3)$ gives the same sum as permutations of $(3,2,1,0)$.)
-
-For the inductive step from $j$ to $j+1$ (with $0 \le j \le r$), write $Q_j(y) = \prod_{i=j+1}^{r+1} P_i(y)^{2^{i-(j+1)}} \in \F_2[y_1,y_2,y_3,y_4]$, so that $\prod_{i=j}^{r+1} P_i(y)^{2^{i-j}} = P_j(y) \cdot Q_j(y^2)$ in $\F_2[y_1,y_2,y_3,y_4]$. Expanding $P_j(y) = \sum_{d \in \supp(P_j)} y^d$, the right-hand side of~\eqref{eq:frob-inv} equals
+For the inductive step from $j$ to $j+1$ ($0 \le j \le r$), put $Q_j(y) = \prod_{i=j+1}^{r+1} P_i(y)^{2^{i-(j+1)}}$, so $\prod_{i=j}^{r+1} P_i(y)^{2^{i-j}} = P_j(y) Q_j(y^2)$ in $\F_2[y_1,\dots,y_4]$. Expanding $P_j(y) = \sum_{d \in \supp(P_j)} y^d$, the right-hand side of~\eqref{eq:frob-inv} equals
 \[
 \sum_{u \in S_j} \sum_{d \in \supp(P_j)} [y^{2^{r+1-j}\mathbf{1} + u - d}]\, Q_j(y^2) \pmod{2}.
 \]
-Because $j \le r$, we have $2^{r+1-j} \in 2\Z$, so $2^{r+1-j}\mathbf{1} + u - d \in (2\Z)^4$ if and only if $u - d \in (2\Z)^4$. For each such pair $(u,d)$, setting $w = (u - d)/2 \in \Z^4$, the Laurent identity gives $[y^{2^{r+1-j}\mathbf{1} + u - d}] Q_j(y^2) = [y^{2^{r+1-(j+1)}\mathbf{1} + w}] Q_j(y)$. Grouping pairs $(u,d)$ by $w$ and reducing counts modulo~$2$ produces precisely $\sum_{w \in S_{j+1}} [y^{2^{r+1-(j+1)}\mathbf{1} + w}] Q_j(y) \pmod{2}$. Setting $j = r + 1$ yields~\eqref{eq:frob-final}.
+Because $j \le r$, $2^{r+1-j}$ is even, so $2^{r+1-j}\mathbf{1} + u - d \in (2\Z)^4$ if and only if $u - d = 2w$ for a unique $w \in \Z^4$. For each such pair, $[y^{2^{r+1-j}\mathbf{1} + 2w}] Q_j(y^2) = [y^{2^{r+1-(j+1)}\mathbf{1} + w}] Q_j(y)$. Collecting terms by~$w$ modulo~$2$ yields $\sum_{w \in S_{j+1}} [y^{2^{r+1-(j+1)}\mathbf{1} + w}] Q_j(y) \pmod{2}$. Setting $j = r + 1$ gives~\eqref{eq:frob-final}.
 \end{proof}
 
 \subsection{Step 4: Completing the proof of \texorpdfstring{Theorem~\ref{thm:c4-false}}{Theorem 2.2}}
 
 \begin{proof}[Proof of Theorem~\ref{thm:c4-false}]
-Part~(1) was established in Step~1. For Part~(2), let $k = 2^r$ with $r = f - 2 \ge 2$, $L = 2k - 2 = 2^{r+1} - 2$, and $C = 4k - 4$. Since $(\mu_1,\nu_1) = ((3,3,2),(4,3,1))$ and $(\mu_2,\nu_2) = ((4,3,1),(3,3,2))$, taking $L - 1$ copies of $(\mu_1,\nu_1)$ and $1$ copy of $(\mu_2,\nu_2)$ yields the multiset unions
+First establish the base case $e = 2$: $m = 4$, $k = 2^r$ ($r = f - 2 \ge 2$), $C_0 = 4k - 4$, and $L = 2k - 2 = 2^{r+1} - 2$. By Step~1, $c^{(4)}_{\mu_1,\nu_1} = c^{(4)}_{\mu_2,\nu_2} = -1$. Taking $L - 1$ copies of $(\mu_1,\nu_1)$ and $1$ copy of $(\mu_2,\nu_2)$ yields the multiset unions
 \[
 \alpha_k = (4,\, 3^{4k-5},\, 2^{2k-3},\, 1), \qquad \beta_k = (4^{2k-3},\, 3^{2k-1},\, 2,\, 1^{2k-3}),
 \]
-each of length $\ell = 6k - 6$ and total size $4(4k-4) = 4C$. Applying Lemma~\ref{lem:C} with $C_2 = \ell - C = 2k - 2 = 2^{r+1} - 2$ gives
+each of length $\ell = 6k - 6$ and size $4C_0$. By Lemma~\ref{lem:C} with $C_2 = \ell - C_0 = 2k - 2 = 2^{r+1} - 2$,
 \[
-K_{(4^C),\, \alpha_k} = K_{(4^{C_2}),\, \bar{\alpha}_k}, \qquad K_{(4^C),\, \beta_k} = K_{(4^{C_2}),\, \bar{\beta}_k},
+K_{(4^{C_0}),\, \alpha_k} = K_{(4^{C_2}),\, \bar{\alpha}_k}, \qquad K_{(4^{C_0}),\, \beta_k} = K_{(4^{C_2}),\, \bar{\beta}_k},
 \]
-where $\bar{\alpha}_k = (3,\, 2^{2k-3},\, 1^{4k-5})$ and $\bar{\beta}_k = (3^{2k-3},\, 2,\, 1^{2k-1})$. Note that the Weyl shift vector is
-\[
-(C_2 + 3,\, C_2 + 2,\, C_2 + 1,\, C_2) = 2^{r+1}\mathbf{1} + (1, 0, -1, -2) = 2^{r+1}\mathbf{1} + b_0.
-\]
-We now write the products $e_{\bar{\alpha}_k}$ and $e_{\bar{\beta}_k}$ in binary form using $k = 2^r$ ($r \ge 2$):
+where $\bar{\alpha}_k = (3,\, 2^{2k-3},\, 1^{4k-5})$ and $\bar{\beta}_k = (3^{2k-3},\, 2,\, 1^{2k-1})$. The target Weyl exponent is $(C_2 + 3, C_2 + 2, C_2 + 1, C_2) = 2^{r+1}\mathbf{1} + b_0$.
+
+Using the binary expansions of the multiplicities of $(e_1, e_2, e_3)$ for $k = 2^r$ ($r \ge 2$):
 \begin{itemize}[leftmargin=1.5em,itemsep=2pt]
-\item For $\bar{\alpha}_k$: the multiplicities of $(e_1, e_2, e_3)$ are $(4k-5,\, 2k-3,\, 1) = (2^{r+2}-5,\, 2^{r+1}-3,\, 1)$. Their binary expansions give
+\item For $\bar{\alpha}_k$: multiplicities $(2^{r+2}-5,\, 2^{r+1}-3,\, 1)$ yield
 \[
-P_0 = e_1 e_2 e_3, \quad P_1 = e_1, \quad P_2 = e_2, \quad P_3 = \cdots = P_r = e_1 e_2, \quad P_{r+1} = e_1.
+P_0 = e_1 e_2 e_3, \quad P_1 = e_1, \quad P_2 = e_2, \quad P_j = e_1 e_2 \;\; (3 \le j \le r), \quad P_{r+1} = e_1,
 \]
-Over $\F_2$ in four variables, the exact monomial supports (verified in Lean by \texttt{monE12\_length}, \texttt{monE13\_length}, and \texttt{monE123\_length}) have cardinalities $|\supp(e_1 e_2)| = 16$, $|\supp(e_1 e_3)| = 12$, and $|\supp(e_1 e_2 e_3)| = 32$. Applying Lemma~\ref{lem:D} and computing the exact state transitions in $\Z^4$ (formalized in Lean~4.36.0 with zero \texttt{native\_decide} and zero \texttt{sorry}) yields the singleton state
+with the chain $3 \le j \le r$ empty when $r = 2$. In $\F_2[y_1,y_2,y_3,y_4]$, the polynomial supports have sizes $|\supp(e_1 e_2)| = 16$, $|\supp(e_1 e_3)| = 12$, and $|\supp(e_1 e_2 e_3)| = 32$ (matching the explicit list lengths certified in Lean by \texttt{monE12\_length}, \texttt{monE13\_length}, and \texttt{monE123\_length}). Computing the recurrence~\eqref{eq:frob-rec} produces an $8$-element state $S_1$, the $4$-element state
 \[
-S_3 = \{(-1, 0, -1, -1)\} \qquad (\text{\texttt{alpha\_prefix\_eq}}),
+S_2 = \{(-1,-1,-1,-1),\, (-1,0,-1,-2),\, (0,-2,-1,-1),\, (0,-1,-1,-2)\},
 \]
-which is an exact fixed point of the $e_1 e_2$-transition (\texttt{alpha\_fixed\_point}):
-\[
-S_{j+1} = S_3 \quad \text{for all } j \ge 3 \qquad (\text{\texttt{alpha\_iter\_fixed}}).
-\]
-At $j = r + 1$, the unique element $u = (-1,0,-1,-1)$ satisfies $\mathbf{1} + u = (0,1,0,0) \in \supp(e_1)$ (\texttt{alpha\_final\_one}). By Lemma~\ref{lem:D}, $K_{(4^C),\alpha_k} \equiv 1 \pmod{2}$ for all $r \ge 2$ (\texttt{alpha\_all\_r\_eq\_one}).
+and the singleton state $S_3 = \{(-1, 0, -1, -1)\}$ (Lean: \texttt{alpha\_prefix\_eq}). Because $S_3$ is an exact fixed point of the autonomous $e_1 e_2$-transition (\texttt{alpha\_fixed\_point}, \texttt{alpha\_iter\_fixed}), we have $S_j = S_3$ for all $3 \le j \le r + 1$. At $j = r + 1$, the unique element $u = (-1,0,-1,-1)$ satisfies $\mathbf{1} + u = (0,1,0,0) \in \supp(e_1)$ (\texttt{alpha\_final\_one}). By Lemma~\ref{lem:D}, $K_{(4^{C_0}),\alpha_k} \equiv 1 \pmod{2}$ for all $r \ge 2$ (\texttt{alpha\_all\_r\_eq\_one}).
 
-\item For $\bar{\beta}_k$: the multiplicities of $(e_1, e_2, e_3)$ are $(2k-1,\, 1,\, 2k-3) = (2^{r+1}-1,\, 1,\, 2^{r+1}-3)$. Their binary expansions give
+\item For $\bar{\beta}_k$: multiplicities $(2^{r+1}-1,\, 1,\, 2^{r+1}-3)$ yield
 \[
-P_0 = e_1 e_2 e_3, \quad P_1 = e_1, \quad P_2 = \cdots = P_r = e_1 e_3, \quad P_{r+1} = 1.
+P_0 = e_1 e_2 e_3, \quad P_1 = e_1, \quad P_j = e_1 e_3 \;\; (2 \le j \le r), \quad P_{r+1} = 1.
 \]
-Applying Lemma~\ref{lem:D} yields the four-element state
-\[
-S_2 = \{(-1,-1,-1,-1),\, (-1,0,-1,-2),\, (0,-2,-1,-1),\, (0,-1,-1,-2)\} \qquad (\text{\texttt{beta\_prefix\_eq}}),
-\]
-which is an exact fixed point of the $e_1 e_3$-transition (\texttt{beta\_fixed\_point}, \texttt{beta\_iter\_fixed}). At $j = r + 1$, since $\supp(1) = \{(0,0,0,0)\}$ and $(-1,-1,-1,-1) \in S_2$ is the unique element with $\mathbf{1} + u = (0,0,0,0)$ (\texttt{beta\_final\_one}), Lemma~\ref{lem:D} gives $K_{(4^C),\beta_k} \equiv 1 \pmod{2}$ for every $r \ge 2$ (\texttt{beta\_all\_r\_eq\_one}).
+The recurrence~\eqref{eq:frob-rec} hits the exact same $4$-element set $S_2$ (\texttt{beta\_prefix\_eq}), which is an exact fixed point of the autonomous $e_1 e_3$-transition (\texttt{beta\_fixed\_point}, \texttt{beta\_iter\_fixed}), so $S_j = S_2$ for all $2 \le j \le r + 1$. At $j = r + 1$, $(-1,-1,-1,-1)$ is the unique element of $S_2$ with $\mathbf{1} + u = (0,0,0,0) \in \supp(1)$ (\texttt{beta\_final\_one}). By Lemma~\ref{lem:D}, $K_{(4^{C_0}),\beta_k} \equiv 1 \pmod{2}$ for all $r \ge 2$ (\texttt{beta\_all\_r\_eq\_one}).
 \end{itemize}
-
-For Part~(3), the multinomial coefficient is $\binom{L}{L-1,1} = L = 2^{r+1} - 2 \equiv 2 \pmod{4}$ for all $r \ge 2$ (\texttt{pow2\_sub2\_mod4}), so $\val_2(L) = 1$. Since $c^{(4)}_{\mu_1,\nu_1} = c^{(4)}_{\mu_2,\nu_2} = -1$ and both Kostka numbers are odd,
+The explicit $8$-element intermediate state $S_1$ is recorded in \texttt{verification\_results.json} under \texttt{alpha\_s1\_state}:
 \[
-\val_2(T_f) = \val_2(L) + 0 + 0 + 0 = 1 < r = f - 2 = f - e
+S_1 = \left\{\begin{array}{@{}l@{}}
+(-2,-2,-2,-1),\, (-2,0,-2,-3),\, (-1,-3,-1,-2),\, (-1,-2,-3,-1),\\
+(-1,-1,-1,-4),\, (-1,0,-3,-3),\, (0,-3,-2,-2),\, (0,-1,-2,-4)
+\end{array}\right\}.
 \]
-for every $f \ge 4$ (\texttt{pow2\_sub2\_not\_dvd\_pow2}, \texttt{deficit\_pos}). Finally, at $f = 4$ ($r = 2, k = 4, L = 6$), three independent exact integer algorithms in \texttt{verify\_zero\_float.py} (dynamic programming, dual Pieri rule, and Weyl determinant evaluation) give $K_{(4^{12}),\alpha_4} = 353{,}947$ and $K_{(4^{12}),\beta_4} = 2{,}199$, yielding $T_4 = 6 \cdot (-1)^5 \cdot (-1) \cdot 353{,}947 \cdot 2{,}199 = 4{,}669{,}976{,}718 \equiv 2 \pmod{4}$ (\texttt{primary\_T4\_eq}, \texttt{primary\_T4\_mod4}, \texttt{primary\_T4\_not\_dvd4}).
+
+Now lift to arbitrary $e \ge 2$ and $f = e + r$ ($r \ge 2$) by induction on $t = e - 2 \ge 0$, setting $m_t = 2^{t+2}$ and $C_t = 2^t C_0 = m_t(k-1)$. Since $D(\gamma) = (2\gamma) \cup (2\gamma)$ is injective, doubles the maximum part, multiplies total size by~$4$, and commutes with multiset union, the pairs $(\mu_i^{(e)}, \nu_i^{(e)}) = (D^t(\mu_i), D^t(\nu_i))$ remain distinct, have all parts at most $m_t$, satisfy $|\mu_i^{(e)}| + |\nu_i^{(e)}| = m_t^2$, and accumulate to $D^t(\alpha_k)$ and $D^t(\beta_k)$ of size $m_t C_t$. Repeated application of Lemma~\ref{lem:A}(2) gives
+\[
+c^{(m_t)}_{\mu_i^{(e)}, \nu_i^{(e)}} \equiv c^{(4)}_{\mu_i, \nu_i} = -1 \equiv 1 \pmod{2} \qquad (i = 1, 2),
+\]
+and repeated application of Lemma~\ref{lem:B}(2) gives
+\[
+K_{(m_t^{C_t}),\, D^t(\alpha_k)} \equiv K_{(4^{C_0}),\, \alpha_k} \equiv 1 \pmod{2}, \qquad
+K_{(m_t^{C_t}),\, D^t(\beta_k)} \equiv K_{(4^{C_0}),\, \beta_k} \equiv 1 \pmod{2}.
+\]
+The multinomial factor $\binom{L}{L-1,1} = L = 2^{r+1} - 2 \equiv 2 \pmod{4}$ is unchanged for all $e \ge 2$ and $r \ge 2$ (Lean: \texttt{pow2\_sub2\_mod4}, \texttt{pow2\_sub2\_not\_dvd\_pow2}). Therefore $\val_2(T_{e,f}) = \val_2(L) = 1 < r = f - e$, giving exact $2$-adic valuation deficit $f - e - 1 \ge 1$ (\texttt{deficit\_pos}).
+
+At the minimal case $(e,f) = (2,4)$ ($r=2, k=4, L=6$), \texttt{verify\_zero\_float.py} computes $K_{(4^{12}),\alpha_4} = 353{,}947$ and $K_{(4^{12}),\beta_4} = 2{,}199$ via three implementations (dynamic programming, dual Pieri rule, and a structurally independent Weyl determinant evaluation), yielding $T_{2,4} = 6 \cdot (-1)^5 \cdot (-1) \cdot 353{,}947 \cdot 2{,}199 = 4{,}669{,}976{,}718 \equiv 2 \pmod{4}$ (\texttt{primary\_T4\_eq}, \texttt{primary\_T4\_mod4}, \texttt{primary\_T4\_not\_dvd4}).
 \end{proof}
 
 \section{Proof of \texorpdfstring{Theorem~\ref{thm:c5-false}}{Theorem 2.3}}
 
 \begin{proof}[Proof of Theorem~\ref{thm:c5-false}]
-(1) Let $m = 2a \ge 2$ be even and let $k \ge 2$, $n = km$, $L = 2(k-1)$. Set $\lambda = (m^a) \subset m^m$; its transpose dual inside $m \times m$ is $\tilde{\lambda}^* = (a^m)$.
+(1) Let $m = 2a \ge 2$ be even and let $k \ge 2$, $C = (k-1)m$, $L = 2(k-1)$. For $\lambda = (m^a) \subseteq (m^m)$, we have $\tilde{\lambda}^* = (a^m)$.
 
-First, compute $M^{se}_{(m^a),(m^a)}$ via the dual Jacobi-Trudi identity for $s_{(m^a)}$: since $\widetilde{(m^a)} = (a^m)$ has $m = 2a$ rows each of length~$a$,
+By the dual Jacobi-Trudi formula for $s_{(m^a)}$ (whose transpose $(a^m)$ has $m = 2a$ parts equal to~$a$),
 \[
 s_{(m^a)} = \det\!\bigl(e_{a - i + j}\bigr)_{1 \le i, j \le 2a},
 \]
-with $e_0 = 1$ and $e_t = 0$ for $t < 0$. To obtain the monomial $e_{(m^a)} = e_m^a e_0^a$, a permutation $\pi \in \Sym_{2a}$ must satisfy $a - i + \pi(i) \in \{0, 2a\}$ for every $1 \le i \le 2a$ (i.e., $a + \pi(i) = i$ or $a + \pi(i) = 2a + i$). Since $1 \le i, \pi(i) \le 2a$, this uniquely determines $\pi(i) \equiv i + a \pmod{2a}$ (in $0$-based indexing, proved in Lean as \texttt{conj5\_unique\_col}):
-\[
-\pi(i) = \begin{cases} i + a & \text{if } 1 \le i \le a, \\ i - a & \text{if } a+1 \le i \le 2a. \end{cases}
-\]
-Every pair $(i, j)$ with $1 \le i \le a < j \le 2a$ satisfies $\pi(i) > \pi(j)$, and no other pair is an inversion. Hence $\pi$ has exactly $a^2$ inversions, giving
-\[
-M^{se}_{(m^a),(m^a)} = \operatorname{sgn}(\pi) = (-1)^{a^2} = (-1)^a.
-\]
+with $e_0 = 1$ and $e_t = 0$ for $t < 0$. To produce $e_{(m^a)} = e_m^a e_0^a$, a permutation $\pi \in \Sym_{2a}$ must satisfy $a - i + \pi(i) \in \{0, 2a\}$ for every $1 \le i \le 2a$. This uniquely forces $\pi(i) = i + a$ for $1 \le i \le a$ and $\pi(i) = i - a$ for $a + 1 \le i \le 2a$ (in $0$-based indexing, proved in Lean as \texttt{conj5\_unique\_col}). Its inversions are precisely the $a^2$ pairs $(i,j)$ with $1 \le i \le a < j \le 2a$, so $M^{se}_{(m^a),(m^a)} = (-1)^{a^2} = (-1)^a$.
 
-Second, compute $M^{se}_{(a^m),(m^a)}$: since $\widetilde{(a^m)} = (m^a)$ has $a$ rows each of length~$m$,
-\[
-s_{(a^m)} = \det\!\bigl(e_{m - i + j}\bigr)_{1 \le i, j \le a}.
-\]
-The main diagonal $j = i$ gives the unique permutation yielding $e_m^a = e_{(m^a)}$, because any off-diagonal entry with $j > i$ requires $e_{m - i + j}$ with index strictly exceeding~$m$, which cannot appear in $e_{(m^a)}$. Since the identity permutation has $0$ inversions, $M^{se}_{(a^m),(m^a)} = +1$.
+For $s_{(a^m)} = \det(e_{m-i+j})_{1 \le i,j \le a}$, any choice with $j > i$ introduces an index strictly exceeding~$m$, which cannot appear in $e_{(m^a)}$; hence the identity permutation uniquely yields $M^{se}_{(a^m),(m^a)} = +1$.
 
-Third, for the single-triple family $c_{(m^a),(m^a),(m^a)} = L$, the multinomial coefficient is $\binom{L}{L} = 1$, and both accumulated weights equal $(m^{aL}) = (m^{n-m})$. A semistandard Young tableau of shape $(m^{n-m})$ and weight $(m^{n-m})$ must place all $m$ entries equal to~$i$ in row~$i$ for every $1 \le i \le n-m$, so $K_{(m^{n-m}),(m^{n-m})} = 1$. Thus the term~\eqref{eq:conj5-term} equals $((-1)^a \cdot 1)^L = (-1)^{2a(k-1)} = 1$ (proved in Lean as \texttt{conj5\_even\_pow\_neg\_one}), while the literal unexponentiated product equals $(-1)^a$. For $(p,e,f) = (2,e,f)$ with $1 \le e < f$, $2^{f-e} \ge 2$ divides neither $1$ nor $(-1)^a$ (\texttt{conj5\_not\_dvd\_one}).
+For the single-triple family $c_{(m^a),(m^a),(m^a)} = L$, we have $\binom{L}{L} = 1$, and both accumulated weights equal $(m^{aL}) = (m^C)$. In an SSYT of shape $(m^C)$ and weight $(m^C)$, row~$i$ must contain all $m$ entries equal to~$i$, so $K_{(m^C),(m^C)} = 1$. Thus the exponentiated term~\eqref{eq:conj5-term} equals $((-1)^a \cdot 1)^L = (-1)^{2a(k-1)} = 1$ (\texttt{conj5\_even\_pow\_neg\_one}), while the positive-support unexponentiated variant equals $(-1)^a$. For $(p,e,f) = (2,e,f)$ with $1 \le e < f$, $2^{f-e} \ge 2$ divides neither~$1$ nor $(-1)^a$ (\texttt{conj5\_not\_dvd\_one}).
 
-(2) Let $(p,e,f) = (3,1,2)$, so $m = 3$, $n = 9$, $k = 3$, $L = 4$, and $n - m = 6$. Take the two triples $(\lambda_1, \mu_1, \nu_1) = ((3), (3), (3,3))$ with multiplicity~$3$ and $(\lambda_2, \mu_2, \nu_2) = ((3,3,3), (3,3,3), \emptyset)$ with multiplicity~$1$. Inside $3 \times 3$, $\tilde{\lambda}_1^* = (2,2,2)$ and $\tilde{\lambda}_2^* = \emptyset$. By the dual Jacobi-Trudi formula:
+(2) Let $(p,e,f) = (3,1,2)$ ($m = 3, n = 9, k = 3, C = 6, L = 4$). For the two triples $(\lambda_1,\mu_1,\nu_1) = ((3),(3),(3,3))$ (multiplicity~$3$) and $(\lambda_2,\mu_2,\nu_2) = ((3,3,3),(3,3,3),\emptyset)$ (multiplicity~$1$), inside $(3^3)$ we have $\tilde{\lambda}_1^* = (2,2,2)$ and $\tilde{\lambda}_2^* = \emptyset$. By dual Jacobi-Trudi:
 \begin{itemize}[leftmargin=1.5em,itemsep=2pt]
 \item $s_{(3)} = \det(e_{1-i+j})_{1 \le i,j \le 3} = e_1^3 - 2e_2 e_1 + e_3$, so $M^{se}_{(3),(3)} = 1$.
 \item $s_{(2,2,2)} = \det(e_{3-i+j})_{1 \le i,j \le 2} = e_3^2 - e_2 e_4$, so $M^{se}_{(2,2,2),(3,3)} = 1$.
-\item $s_{(3,3,3)} = \det(e_{3-i+j})_{1 \le i,j \le 3}$: the unique permutation avoiding $e_t$ with $t > 3$ is the identity $j = i$, giving $M^{se}_{(3,3,3),(3,3,3)} = 1$, and trivially $M^{se}_{\emptyset,\emptyset} = 1$.
+\item $s_{(3,3,3)} = \det(e_{3-i+j})_{1 \le i,j \le 3}$: avoiding $e_t$ with $t > 3$ forces $j = i$, giving $M^{se}_{(3,3,3),(3,3,3)} = 1$, and trivially $M^{se}_{\emptyset,\emptyset} = 1$.
 \end{itemize}
-Both accumulated weights equal $(3^6)$, so $K_{(3^6),(3^6)} = 1$. Therefore both~\eqref{eq:conj5-term} and its literal unexponentiated variant evaluate to $\binom{4}{3,1} = 4 \equiv 1 \pmod{3}$, which is not divisible by~$3$ (\texttt{conj5\_p3\_witness\_val}, \texttt{conj5\_p3\_witness\_not\_dvd}).
+Both accumulated weights equal $(3^6)$, so $K_{(3^6),(3^6)} = 1$. Thus both~\eqref{eq:conj5-term} and the positive-support unexponentiated variant equal $\binom{4}{3,1} = 4 \equiv 1 \pmod{3}$ (\texttt{conj5\_p3\_witness\_val}, \texttt{conj5\_p3\_witness\_not\_dvd}).
 \end{proof}
 
-\begin{remark}[Auxiliary $m=3, p=3$ check on $M^{se}_{(3,3),(3,3)}$]
-In \texttt{verify\_zero\_float.py}, we also verify $s_{(3,3)} = e_2^3 - 2e_3 e_2 e_1 + e_3^2 + e_4 e_1^2 - e_4 e_2$, which has $M^{se}_{(3,3),(3,3)} = 1$ (from the unique permutation $(2,3,1)$ with $2$ inversions in $\det(e_{2-i+j})_{1 \le i,j \le 3}$, sign $(-1)^2 = +1$).
+\begin{remark}[Auxiliary $m=3$ coefficient check]
+In \texttt{verify\_zero\_float.py}, we also explicitly verify the full five-term dictionary equality $s_{(3,3)} = e_2^3 - 2e_1 e_2 e_3 + e_3^2 + e_1^2 e_4 - e_2 e_4$, where $M^{se}_{(3,3),(3,3)} = 1$ comes from the unique permutation $(2,3,1)$ with $2$ inversions in $\det(e_{2-i+j})_{1 \le i,j \le 3}$, sign $(-1)^2 = +1$.
 \end{remark}
 
 \section{Verification Architecture and Honest Scope Attribution}
 
-To make every analytical and computational claim independently auditable, the companion MIT-licensed repository (\texttt{tripathy-kostka-divisibility-resolution}) separates our evidence into three distinct categories:
+Our evidence in the companion MIT-licensed repository (\texttt{tripathy-kostka-\allowbreak divisibility-\allowbreak resolution}) is partitioned into three distinct layers:
 \begin{enumerate}[leftmargin=2em,itemsep=2pt]
-\item \textbf{Purely analytical proofs (no computer required):} Lemmas~\ref{lem:diag}, \ref{lem:A}, \ref{lem:B}, \ref{lem:C}, and~\ref{lem:D}; Theorem~\ref{thm:c4-k2}; Theorem~\ref{thm:c5-false}; and the exact identity $m_{(4,2,1,1)} = e_4 e_2 e_1^2 - 2e_4 e_2^2 - e_4 e_3 e_1 + 4e_4^2$ giving $c^{(4)}_{(4,3,1),(3,3,2)} = -1$.
-\item \textbf{Exact integer Python verification:} The scripts \texttt{verify\_zero\_float.py}, \texttt{hp\_check.py}, and \texttt{tests/\allowbreak test\_verify.py} perform strictly zero floating-point arithmetic (\texttt{AST = (0,0,0)}), $50$-digit \texttt{mpmath} cross-checks, and \texttt{pytest -W error}. Table~\ref{tab:census} summarizes every finite check and its exact search domain (detailed verbatim in Appendix~\ref{app:domains}).
-\item \textbf{Pure-\texttt{Init} Lean~4.36.0 kernel verification:} The file \texttt{lean/\allowbreak TripathyDivisibility.lean} has zero Mathlib dependencies, compiles with \texttt{-DwarningAsError=true}, contains zero \texttt{sorry}, zero custom axioms, and zero \texttt{native\_decide}, and passes \texttt{lake env} \texttt{leanchecker --fresh} \texttt{TripathyDivisibility}. Every declaration's exact axiom set (audited via \texttt{AuditAxioms.lean}) is a subset of \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. We list all $27$ declarations verbatim in Table~\ref{tab:lean}.
+\item \textbf{Purely analytical proofs:} The coproduct derivation~\eqref{eq:g-Fm}; Lemmas~\ref{lem:diag}, \ref{lem:A}, \ref{lem:B}, \ref{lem:C}, and~\ref{lem:D}; Theorems~\ref{thm:c4-k2} and~\ref{thm:c5-false}; the four-variable identity $m_{(4,2,1,1)} = e_4 m_{(3,1)} = e_{(4,2,1,1)} - 2e_{(4,2,2)} - e_{(4,3,1)} + 4e_{(4,4)}$ giving $c^{(4)}_{(4,3,1),(3,3,2)} = -1$; and the doubling-lift argument completing Theorem~\ref{thm:c4-false} and Corollary~\ref{cor:p2-class}.
+\item \textbf{Scripted Python verification:} \texttt{verify\_zero\_float.py} uses exact integer arithmetic only (its self-AST audit checks its own file for \texttt{float} constants, \texttt{float()} calls, and \texttt{ast.Div} nodes, returning $(0,0,0)$), generating \texttt{verification\_results.json}. Separately, \texttt{hp\_check.py} performs supplementary $50$-decimal-digit arbitrary-precision floating-point consistency checks via \texttt{mpmath}, and \texttt{tests/\allowbreak test\_verify.py} runs unit assertions under \texttt{pytest -W error}. Table~\ref{tab:census} summarizes the main checks (full domains in Appendix~\ref{app:domains}).
+\item \textbf{Pure-\texttt{Init} Lean~4.36.0 kernel verification:} The file \texttt{lean/\allowbreak TripathyDivisibility.lean} contains $27$ theorems, $25$ definitions, and $1$ abbreviation, with zero Mathlib dependencies, zero \texttt{sorry}, zero custom axioms, and zero \texttt{native\_decide}. It builds with \texttt{-DwarningAsError=true} and passes \texttt{lake env} \texttt{leanchecker --fresh} \texttt{TripathyDivisibility}. The exact axiom output of \texttt{AuditAxioms.lean} is saved in \texttt{lean/\allowbreak axioms\_snapshot.txt} and verified against Table~\ref{tab:lean} by \texttt{scripts/\allowbreak check\_tex\_parity.py}. Table~\ref{tab:lean} summarizes all $27$ audited theorem declarations (every axiom set is a subset of \texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}).
 \end{enumerate}
 
 \begin{table}[ht]
 \centering
-\caption{Exact integer checks in \texttt{verify\_zero\_float.py} (\texttt{verification\_results.json}).}
+\caption{Selected exact integer checks in \texttt{verify\_zero\_float.py} (\texttt{verification\_results.json}).}
 \label{tab:census}
 \small
 \begin{tabular}{@{}lll@{}}
 \toprule
 Check & Exact Domain / Parameters & Outcome \\
 \midrule
-AST zero-float audit & \texttt{verify\_zero\_float.py} AST & $(0, 0, 0)$ violations \\
-$F_m = \prod_{i,j=1}^m (x_i+y_j)$ & $m = 1,2,3,4$; $8$ random $\Z$ points each & Exact match ($2, 7, 34, 219$ terms) \\
-$\tau$ involution, $0$ fixed pts & $m = 1,\dots,8$ ($17{,}576$ total boxes) & $0$ fixed points \\
-Diagonal $c^{(m)}_{\mu,\mu}$ even & $m = 1,2,3,4$ ($0, 1, 0, 3$ diag. pairs) & All even \\
+Self-AST audit & \texttt{verify\_zero\_float.py} (3 syntactic checks) & $(0, 0, 0)$ violations \\
+$\overline{F}_m = \prod_{i,j=1}^m (x_i+y_j)$ & $m = 1,2,3,4$; $8$ random $\Z$ points each & Match ($2, 7, 34, 219$ terms) \\
+$\tau$ involution, $0$ fixed pts & $m = 1,\dots,8$ ($17{,}576$ partitions tested) & $0$ fixed points \\
+Diagonal $c^{(m)}_{\mu,\mu}$ even & $m = 1,2,3,4$ ($0, 1, 0, 3$ diag.\ pairs) & All even \\
 Lemma~\ref{lem:A} mod~$2$ & $a = 1$ ($2$ pairs), $a = 2$ ($6$ pairs) & Exact match \\
-Lemma~\ref{lem:B} mod~$2$ & $a=1$ ($2$), $a=2$ ($15$), $a=3$ ($10$ samples) & $0$ mismatches \\
-Theorem~\ref{thm:c4-k2} census & $(2,4)$ ($8$ nz terms); $(4,8)$ ($2{,}410$ nz) & Sums $6, 70$; $0$ odd terms \\
-$(4,16)$ primary witness & $3$-way Kostka + $2$-way $c^{(4)}$ & $353{,}947$; $2{,}199$; $T_4 = 4{,}669{,}976{,}718$ \\
+Lemma~\ref{lem:B} (square) & $a=1$ ($2$), $a=2$ ($15$), $a=3$ ($10$ samples) & $0$ mismatches \\
+Lemma~\ref{lem:B} (rectangular) & $7$ pairs $(m,C)$; $15$ eligible weights & $0$ mismatches \\
+Theorem~\ref{thm:c4-k2} census & $(2,4)$ ($8$ nz terms); $(4,8)$ ($2{,}410$ nz) & Sums $6, 70$; $0$ odd \\
+$(4,16)$ primary witness & DP/Pieri/Weyl Kostka + 2-way $c^{(4)}$ & $353{,}947$; $2{,}199$; $T_{2,4}$ \\
 $(4,16)$ 1-/2-part census & $(6,)$: $33$; $(5,1)$: $372$; $(4,2)$: $1{,}080$ & Bad mod~$4$: $0$; $48$; $0$ \\
-Frobenius automata & $r = 2,\dots,20$ ($f = 4,\dots,22$) & $|S_\alpha|=1$, $|S_\beta|=4$, all odd \\
-Theorem~\ref{thm:c5-false} checks & $m = 2,4,6$; $(3,9)$ $(3,1)$ tuples & $M^{se}$ match; $66$ bad mod~$3$ \\
+Frobenius automata & Fixed pts + direct parity, $r = 2,\dots,20$ & $|S_\alpha|=1$, $|S_\beta|=4$, odd \\
+Theorem~\ref{thm:c5-false} & $m=2,4,6$; $s_{(3,3)}$; $m_{(4,2,1,1)}$; $(3,9)$ $(3,1)$ & Match; $66$ bad mod~$3$ \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \begin{table}[ht]
 \centering
-\caption{All $27$ declarations audited in \texttt{lean/AuditAxioms.lean} (Lean~4.36.0, pure \texttt{Init}).}
+\caption{Summary of all $27$ audited Lean~4.36.0 theorems (\texttt{lean/AuditAxioms.lean}).}
 \label{tab:lean}
 \footnotesize
+\setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}lll@{}}
 \toprule
-Declaration & Scope / Statement & Axioms Reported \\
+Theorem Name & Informal Summary of Statement & Axioms Reported \\
 \midrule
 \texttt{pow2\_sub2\_mod4} & $\forall r \ge 2,\; (2^{r+1}-2) \bmod 4 = 2$ & \texttt{propext, Quot.sound} \\
 \texttt{pow2\_sub2\_not\_dvd\_pow2} & $\forall r \ge 2,\; 2^r \nmid (2^{r+1}-2)$ & \texttt{propext, Quot.sound} \\
 \texttt{tauMem\_invol} & $\tau^2 = \mathrm{id}$ on $m \times m$ indicators & \texttt{propext, Quot.sound} \\
 \texttt{tauMem\_no\_fixed\_point} & $\forall m \ge 1,\; \tau$ has no fixed point & \texttt{propext, Quot.sound} \\
 \texttt{doubled\_mod2\_eq\_zero} & $\forall n,\; (n+n) \bmod 2 = 0$ & \texttt{propext, Quot.sound} \\
-\texttt{monE12\_length} & $|\supp(e_1 e_2)| = 16$ over $\F_2$ & \texttt{propext, Classical.choice, Quot.sound} \\
-\texttt{monE13\_length} & $|\supp(e_1 e_3)| = 12$ over $\F_2$ & \texttt{propext, Classical.choice, Quot.sound} \\
-\texttt{monE123\_length} & $|\supp(e_1 e_2 e_3)| = 32$ over $\F_2$ & \texttt{propext, Classical.choice, Quot.sound} \\
+\texttt{monE12\_length} & $|\mathrm{monE12}| = 16$ (list rep.\ of $e_1 e_2$) & \texttt{propext, Classical.choice, Quot.sound} \\
+\texttt{monE13\_length} & $|\mathrm{monE13}| = 12$ (list rep.\ of $e_1 e_3$) & \texttt{propext, Classical.choice, Quot.sound} \\
+\texttt{monE123\_length} & $|\mathrm{monE123}| = 32$ (list rep.\ of $e_1 e_2 e_3$) & \texttt{propext, Classical.choice, Quot.sound} \\
 \texttt{alpha\_prefix\_eq} & $S_3 = \{(-1,0,-1,-1)\}$ & \texttt{propext, Classical.choice, Quot.sound} \\
-\texttt{alpha\_fixed\_point} & $\mathrm{stepMod2}(\alpha\mathrm{Fixed}, e_{12}) = \alpha\mathrm{Fixed}$ & \texttt{propext, Classical.choice, Quot.sound} \\
-\texttt{alpha\_iter\_fixed} & $\forall t,\; \mathrm{iterStep}(e_{12}, t, \alpha\mathrm{Fixed}) = \alpha\mathrm{Fixed}$ & \texttt{propext, Classical.choice, Quot.sound} \\
+\texttt{alpha\_fixed\_point} & $\mathrm{stepMod2}(\alpha\mathrm{Fixed}, \mathrm{monE12}) = \alpha\mathrm{Fixed}$ & \texttt{propext, Classical.choice, Quot.sound} \\
+\texttt{alpha\_iter\_fixed} & $\forall t,\; \mathrm{iterStep}(\mathrm{monE12}, t, \alpha\mathrm{Fixed}) = \alpha\mathrm{Fixed}$ & \texttt{propext, Classical.choice, Quot.sound} \\
 \texttt{alpha\_final\_one} & $\mathrm{evalAlphaFinal}(\alpha\mathrm{Fixed}) = 1$ & \texttt{propext, Classical.choice, Quot.sound} \\
 \texttt{alpha\_all\_r\_eq\_one} & $\forall r \ge 2,\; \mathrm{alphaRun}(r) = 1$ & \texttt{propext, Classical.choice, Quot.sound} \\
 \texttt{beta\_prefix\_eq} & $S_2 = \beta\mathrm{Fixed}$ ($4$ vectors) & \texttt{propext, Classical.choice, Quot.sound} \\
-\texttt{beta\_fixed\_point} & $\mathrm{stepMod2}(\beta\mathrm{Fixed}, e_{13}) = \beta\mathrm{Fixed}$ & \texttt{propext, Classical.choice, Quot.sound} \\
-\texttt{beta\_iter\_fixed} & $\forall t,\; \mathrm{iterStep}(e_{13}, t, \beta\mathrm{Fixed}) = \beta\mathrm{Fixed}$ & \texttt{propext, Classical.choice, Quot.sound} \\
+\texttt{beta\_fixed\_point} & $\mathrm{stepMod2}(\beta\mathrm{Fixed}, \mathrm{monE13}) = \beta\mathrm{Fixed}$ & \texttt{propext, Classical.choice, Quot.sound} \\
+\texttt{beta\_iter\_fixed} & $\forall t,\; \mathrm{iterStep}(\mathrm{monE13}, t, \beta\mathrm{Fixed}) = \beta\mathrm{Fixed}$ & \texttt{propext, Classical.choice, Quot.sound} \\
 \texttt{beta\_final\_one} & $\mathrm{evalBetaFinal}(\beta\mathrm{Fixed}) = 1$ & \texttt{propext, Classical.choice, Quot.sound} \\
 \texttt{beta\_all\_r\_eq\_one} & $\forall r \ge 1,\; \mathrm{betaRun}(r) = 1$ & \texttt{propext, Classical.choice, Quot.sound} \\
 \texttt{primary\_T4\_eq} & $\mathrm{primaryT4} = 4669976718$ & \emph{(none)} \\
@@ -529,29 +536,32 @@ Declaration & Scope / Statement & Axioms Reported \\
 \end{table}
 
 \begin{remark}[Exact boundary of Lean formalization]
-Lean~4.36.0 certifies the arithmetic of $L = 2^{r+1}-2$, the indicator involution $\tau$, the exact $\F_2$ monomial support sizes of $e_{12}, e_{13}, e_{123}$, the complete infinite-family Frobenius automaton runs \texttt{alphaRun} ($r \ge 2$) and \texttt{betaRun} ($r \ge 1$), the witness arithmetic of \texttt{primaryT4} (taking $c^{(4)} = -1$, $K_\alpha = 353{,}947$, and $K_\beta = 2{,}199$ as certified inputs), the valuation deficit inequality, and the discrete lemmas of Theorem~\ref{thm:c5-false}. The symmetric-function bridges connecting $K_{(4^C),\alpha_k}$ to \texttt{alphaRun} and $K_{(4^C),\beta_k}$ to \texttt{betaRun} (Lemmas~\ref{lem:C} and~\ref{lem:D}), as well as the proofs of Lemmas~\ref{lem:A} and~\ref{lem:B}, are proved analytically in Sections~3 and~4 and cross-checked in \texttt{verify\_zero\_float.py}.
+The Lean library certifies the arithmetic of $L = 2^{r+1}-2$, the indicator involution $\tau$, the lengths of the explicitly implemented monomial lists \texttt{monE12}, \texttt{monE13}, and \texttt{monE123}, the Frobenius automaton runs \texttt{alphaRun} ($r \ge 2$) and \texttt{betaRun} ($r \ge 1$), the witness arithmetic of \texttt{primaryT4} (taking $c^{(4)} = -1$, $K_\alpha = 353{,}947$, and $K_\beta = 2{,}199$ as inputs), the deficit inequality $1 < f - 2$ for $f \ge 4$, and the discrete lemmas of Theorem~\ref{thm:c5-false}. The symmetric-function correspondence between those list representations and $e_1 e_2, e_1 e_3, e_1 e_2 e_3$, the bridges connecting $K_{(4^{C_0}),\alpha_k}$ and $K_{(4^{C_0}),\beta_k}$ to the automaton runs (Lemmas~\ref{lem:C} and~\ref{lem:D}), Lemmas~\ref{lem:A} and~\ref{lem:B}, and the lifting step for $e \ge 3$ are proved analytically in Sections~3 and~4 and cross-checked on finite instances in \texttt{verify\_zero\_float.py}.
 \end{remark}
 
 \appendix
 
 \section{Exact Algorithmic Search Domains and Reproducibility}\label{app:domains}
 
-\subsection{Exact Domains of Finite Censuses in \texorpdfstring{\texttt{verify\_zero\_float.py}}{verify\_zero\_float.py}}
+\subsection{Exact Domains of Scripted Checks in \texorpdfstring{\texttt{verify\_zero\_float.py}}{verify\_zero\_float.py}}
 
-To prevent any ambiguity between reported counts and code behavior, each census routine operates over the following exact restricted domain:
 \begin{enumerate}[leftmargin=2em,itemsep=2pt]
-\item \textbf{\texttt{check\_Fm\_eval\_identity}:} For $m \in \{1,2,3,4\}$, compares the elementary-basis dictionary \texttt{Fs[m]} against $\prod_{i,j=1}^m (x_i+y_j)$ at $8$ pseudo-random integer pairs $(x, y) \in \{-6,\dots,8\}^m \times \{-6,\dots,8\}^m$ (using fixed seed \texttt{20261219}).
-\item \textbf{\texttt{involution\_checks}:} Exhaustive over all partitions $\lambda \in \mathcal{P}(m,m)$ for $m = 1,\dots,8$, totaling $\sum_{m=1}^8 \binom{2m}{m} = 2 + 6 + 20 + 70 + 252 + 924 + 3432 + 12870 = 17{,}576$ partitions.
-\item \textbf{\texttt{lemma\_a}:} Exhaustive over all pairs $(\mu,\nu)$ with even parts and odd $c^{(2a)}_{\mu,\nu}$ in \texttt{Fs[2a]} for $a \in \{1,2\}$.
-\item \textbf{\texttt{lemma\_b}:} For $a \in \{1,2\}$ ($m = 2a$), exhaustive over all partitions $\mu$ of $m^2/2$ with parts at most~$m$ ($2$ partitions for $a=1$, $15$ partitions for $a=2$). For $a = 3$ ($m = 6$), checks $10$ explicitly listed sample partitions of~$18$ with parts at most~$6$ (not an exhaustive census at $m = 6$).
-\item \textbf{\texttt{census\_conj4\_k2}:} For $m \in \{2,4\}$ ($n = 2m$, $L = 2$), exhaustive over all nonzero terms in \texttt{Fs[m]}$^2$ paired with $s_{(m^m)} s'_{(m^m)}$ (diagonal pairs and unordered off-diagonal pairs), asserting total sum equals $\binom{2m}{m}$ and zero odd terms.
-\item \textbf{\texttt{census\_conj4\_4\_16\_two\_part}:} Covers $1$-part and $2$-part multinomial patterns of $F_4^6$ whose multinomial coefficient is not divisible by~$4$:
+\item \textbf{\texttt{check\_ast\_zero\_float}:} Parses \texttt{verify\_zero\_float.py} only and counts (i) \texttt{ast.Constant} nodes of type \texttt{float}, (ii) calls to \texttt{float()}, and (iii) \texttt{ast.Div} nodes; returns $(0, 0, 0)$. It does not audit \texttt{hp\_check.py}.
+\item \textbf{\texttt{check\_Fm\_eval\_identity}:} For $m \in \{1,2,3,4\}$, compares the specialized dictionary \texttt{Fs[m]} against $\prod_{i,j=1}^m (x_i+y_j)$ at $8$ pseudo-random integer pairs $(x, y) \in \{-6,\dots,8\}^m \times \{-6,\dots,8\}^m$ (fixed seed \texttt{20261219}).
+\item \textbf{\texttt{involution\_checks}:} Exhaustive over all partitions $\lambda \in \mathcal{P}(m,m)$ for $m = 1,\dots,8$, totaling $\sum_{m=1}^8 \binom{2m}{m} = 2 + 6 + 20 + 70 + 252 + 924 + 3432 + 12870 = 17{,}576$ partitions tested.
+\item \textbf{\texttt{diag\_even\_counts}:} Checks that every diagonal entry $c^{(m)}_{\mu,\mu}$ present in \texttt{Fs[m]} for $m = 1,2,3,4$ is even ($0, 1, 0, 3$ nonzero diagonal pairs respectively).
+\item \textbf{\texttt{lemma\_a}:} Exhaustive over all pairs $(\mu,\nu)$ with even parts and odd $c^{(2a)}_{\mu,\nu}$ in \texttt{Fs[2a]} for $a \in \{1,2\}$ ($2$ and $6$ pairs respectively).
+\item \textbf{\texttt{lemma\_b} (square) and \texttt{gen\_lemma\_b} (rectangular):} For $a \in \{1,2\}$, exhaustive over all partitions $\mu$ of $2a^2$ with parts at most~$2a$ ($2$ and $15$ partitions respectively). For $a = 3$ ($m = 6$), checks the $10$ listed partitions of~$18$: $(6,6,6)$, $(6,6,4,2)$, $(6,4,4,4)$, $(6,4,4,2,2)$, $(6,2,2,2,2,2,2)$, $(6,6,5,1)$, $(6,5,5,2)$, $(5,5,4,4)$, $(4,4,4,3,3)$, and $(6,3,3,3,3)$. Separately, \texttt{gen\_lemma\_b} exhaustively checks $K_{((2m)^{2C}), D(\gamma)} \equiv K_{(m^C), \gamma} \pmod{2}$ over all partitions $\gamma$ of $mC$ with parts at most~$m$ for $(m,C) \in \{(1,1),(1,2),(1,3),(2,1),(2,2),(2,3),(3,1)\}$ ($15$ total instances, $0$ mismatches).
+\item \textbf{\texttt{census\_conj4\_k2}:} For $m \in \{2,4\}$ ($n = 2m$, $L = 2$), exhaustive over all diagonal and unordered off-diagonal pairs in \texttt{Fs[m]} with $|\mu_1| + |\mu_2| = m^2$, verifying total sum equals $\binom{2m}{m}$ and zero odd terms.
+\item \textbf{\texttt{thm2\_primary\_4\_16}:} Computes $K_{(4^{12}),\alpha_4} = 353{,}947$ and $K_{(4^{12}),\beta_4} = 2{,}199$ via three routines: dynamic programming (\texttt{kostka\_rect}), dual Pieri horizontal-strip recursion (\texttt{kostka\_by\_\allowbreak dual\_pieri}, sharing the strip-addition principle), and a structurally independent Weyl alternant evaluation (\texttt{kostka\_by\_weyl\_det}).
+\item \textbf{\texttt{census\_conj4\_4\_16\_two\_part}:} Covers $1$-part and $2$-part patterns of $\overline{F}_4^6$ whose multinomial coefficient is not divisible by~$4$, writing $c_i = c^{(4)}_{\mu_i,\nu_i}$:
   \begin{itemize}[leftmargin=1.5em,itemsep=1pt]
-  \item Pattern $(6,)$: all pairs $(\mu_1,\nu_1) \in \mathrm{supp}(F_4)$ with $|\mu_1| = 8$ (\texttt{tested} $= 33$); skips terms with $(c_1^6) \equiv 0 \pmod{4}$.
-  \item Patterns $(5,1)$ and $(4,2)$: all \emph{ordered} pairs $((\mu_1,\nu_1),(\mu_2,\nu_2)) \in \mathrm{supp}(F_4)^2$ with $(\mu_1,\nu_1) \ne (\mu_2,\nu_2)$ satisfying $5|\mu_1| + |\mu_2| = 48$ (resp.\ $4|\mu_1| + 2|\mu_2| = 48$), pre-filtered by $\binom{6}{a} c_1^a c_2^b \not\equiv 0 \pmod{4}$. The reported counts \texttt{tested} $= 372$ for $(5,1)$ and \texttt{tested} $= 1{,}080$ for $(4,2)$ count ordered pairs passing this pre-filter. Pattern $(3,3)$ is omitted because $\binom{6}{3} = 20 \equiv 0 \pmod{4}$ forces every $(3,3)$ term to be divisible by~$4$. Patterns with $3$ or more distinct pairs are not enumerated by this census.
+  \item Pattern $(6,)$: all pairs $(\mu_1,\nu_1) \in \supp(\overline{F}_4)$ with $|\mu_1| = 8$ (\texttt{tested} $= 33$); skips terms with $c_1^6 \equiv 0 \pmod{4}$.
+  \item Patterns $(5,1)$ and $(4,2)$: all ordered pairs $((\mu_1,\nu_1),(\mu_2,\nu_2)) \in \supp(\overline{F}_4)^2$ with $(\mu_1,\nu_1) \ne (\mu_2,\nu_2)$, $5|\mu_1|+|\mu_2| = 48$ (resp.\ $4|\mu_1|+2|\mu_2| = 48$), pre-filtered by $\binom{6}{s} c_1^s c_2^{6-s} \not\equiv 0 \pmod{4}$. Reported counts \texttt{tested} $= 372$ for $(5,1)$ and \texttt{tested} $= 1{,}080$ for $(4,2)$ count ordered pairs passing this pre-filter. Pattern $(3,3)$ is omitted because $\binom{6}{3} = 20 \equiv 0 \pmod{4}$. Patterns with $3$ or more distinct pairs are not enumerated.
   \end{itemize}
-\item \textbf{\texttt{census\_conj5\_3\_9}:} Restricted to $(3,1)$ two-triple patterns at $(p,e,f) = (3,1,2)$ ($m=3, n=9, L=4$). Enumerates ordered pairs of distinct triples $((\lambda_1,\mu_1,\nu_1), (\lambda_2,\mu_2,\nu_2))$ with $\lambda_1,\lambda_2 \subset 3^3$, $\mu_1,\nu_1,\mu_2,\nu_2$ having all parts at most~$3$, $(M^{se}_{\lambda_i\mu_i} M^{se}_{\tilde{\lambda}_i^*\nu_i}) \not\equiv 0 \pmod{3}$, and $3|\mu_1| + |\mu_2| = 18$, counting those with $4 p_1^3 p_2 K_{(3^6),a} K_{(3^6),b} \not\equiv 0 \pmod{3}$ ($66$ failing ordered pairs).
-\item \textbf{Frobenius automata checks:} Computes the exact sets $S_\alpha, S_\beta$ and evaluates the parity for every integer $r \in \{2,\dots,20\}$ ($f \in \{4,\dots,22\}$), agreeing with the Lean theorems for all $r \ge 2$.
+\item \textbf{Frobenius automata checks:} Separately verifies (i) the fixed-point states $S_3$ (size~$1$) and $S_2$ (size~$4$) and their terminal evaluations, and (ii) direct step-by-step parity runs for every integer $r \in \{2,\dots,20\}$ ($f \in \{4,\dots,22\}$), confirming oddness throughout.
+\item \textbf{Theorem~\ref{thm:c5-false} checks:} Checks $\widetilde{(m^a)}^* = (a^m)$, $M^{se}_{(m^a),(m^a)} = (-1)^a$, and $M^{se}_{(a^m),(m^a)} = 1$ for $a \in \{1,2,3\}$ ($m \in \{2,4,6\}$); verifies five rectangular Kostka values $K_{(2^2),(2^2)} = K_{(2^6),(2^6)} = K_{(4^4),(4^4)} = K_{(4^{12}),(4^{12})} = K_{(6^6),(6^6)} = 1$; asserts the exact five-term expansion of $s_{(3,3)}$ and the four-term four-variable expansion of $m_{(4,2,1,1)}$.
+\item \textbf{\texttt{census\_conj5\_3\_9}:} Restricted to $(3,1)$ two-triple patterns at $(p,e,f) = (3,1,2)$ ($m=3, n=9, L=4$). Enumerates ordered pairs of distinct triples $((\lambda_1,\mu_1,\nu_1), (\lambda_2,\mu_2,\nu_2))$ with $\lambda_1,\lambda_2 \subseteq (3^3)$, $\mu_1,\nu_1,\mu_2,\nu_2$ having all parts at most~$3$, $p_i := M^{se}_{\lambda_i\mu_i} M^{se}_{\tau(\lambda_i),\nu_i} \not\equiv 0 \pmod{3}$, and $3|\mu_1| + |\mu_2| = 18$. Put $a := \mu_1^{\cup 3} \cup \mu_2$, $b := \nu_1^{\cup 3} \cup \nu_2$; counts ordered pairs with $4 p_1^3 p_2 K_{(3^6),a} K_{(3^6),b} \not\equiv 0 \pmod{3}$ ($66$ failing pairs), and checks witness value~$4$.
 \end{enumerate}
 
 \subsection{Reproduction Commands}
@@ -563,10 +573,11 @@ python3 hp_check.py
 pytest -W error
 python3 scripts/check_tex_parity.py
 sha256sum -c SHA256SUMS
-cd lean && lake build && lake env lean AuditAxioms.lean \
+cd lean && lake build \
+        && lake env lean -DwarningAsError=true AuditAxioms.lean \
         && lake env leanchecker --fresh TripathyDivisibility
 \end{verbatim}
-(On Lean~4.36.0, \texttt{lean/lakefile.lean} passes \texttt{-DwarningAsError=true} to all modules.)
+Note that \texttt{lean/lakefile.lean} sets \texttt{-DwarningAsError=true} for \texttt{lake build}; the standalone \texttt{AuditAxioms.lean} invocation above passes \texttt{-DwarningAsError=true} explicitly.
 
 \begin{thebibliography}{9}
 
